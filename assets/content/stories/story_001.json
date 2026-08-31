@@ -1,0 +1,152 @@
+{
+  "id": "story_001",
+  "slug": "sirr_al_shagara_al_kabira",
+  "title": "سر الشجرة الكبيرة",
+  "series": "haret_al_hakayat",
+  "language_mode": "egyptian_arabic",
+  "age_band": "6_7",
+  "estimated_minutes": 8,
+  "cover_asset": "cover_story_001",
+  "description": "ليلى وسليم يكتشفان علامة غامضة محفورة على جذع شجرة الحارة القديمة، ويخوضان مغامرة شيقة بين الورش والذكريات لكشف سر صندوق مدفون تركته تيتا نوال منذ سنوات طويلة.",
+  "characters": ["laila", "salim", "teta_nawal", "ammo_fawzy"],
+  "themes": ["curiosity", "cooperation", "family_memory", "heritage"],
+  "end_question": "لو حبيت تدفن صندوق ذكريات تحت شجرة الحارة، إيه أول حاجة حلوة هتحطها جواه عشان يفتكروك بيها؟",
+  "activity": {
+    "type": "find_the_detail",
+    "prompt": "ارجعوا لصفحات القصة.. شوفوا العلامة اللي تيتا نوال حفرتها زمان كانت شكل إيه؟"
+  },
+  "premium": false,
+  "version": 2,
+  "pages": [
+    {
+      "id": "story_001_p1",
+      "image_asset": "story_001_tree_mark",
+      "layout": "full_illustration_text",
+      "scene_title": "علامة الصباح الغامضة",
+      "image_prompt": "Warm, colorful, soft storybook illustration for children ages 4-8. Close-up medium shot of the textured bark of a giant ancient tree. Laila (7yo, curly dark hair, coral shirt, teal overalls) gently touches a small carved mark shaped like a twinkling star next to a heart. Her face shows deep curiosity with one eyebrow raised. Beside her, Felfel the orange-and-white chubby street cat with a notched left ear sits on a root, sniffing the bark curiously. Bright morning sunlight dapples through leaves.",
+      "alt_text": "ليلى تلمس علامة نجمة وقلب محفورة على جذع شجرة ضخمة وبجانبها قطة برتقالية",
+      "mood_hint": "غموض لطيف وفضول صباحي دافئ",
+      "parent_cue": {
+        "text": "🎭 قلها بصوت فيه همس وفضول مشوق: مين يا ترى اللي ساب السر ده هنا؟"
+      },
+      "text": "مع أول خيوط شمس الصبح، نزلت ليلى تجري في ساحة الحارة وهي شايلا شنطتها الصغيرة الكروس اللي دايمًا فيها دفتر ملاحظاتها وقلمها الرصاص. كانت الحارة لسه بتصحى على مهل، وروايح الفطير السخن طالعة من فرن عم رمضان، والشجرة العتيقة الكبيرة اللي في قلب الحارة واقفة شامخة بفروعها الخضرا الواسعة اللي بتضلل على كل البيوت.\n\nوقفت ليلى جنب جذع الشجرة زي عادتها كل يوم، بس عينها لمحت فجأة حاجة غريبة جدًا ما كانتش واخدة بالها منها قبل كده! على ارتفاع واطي قريب من الأرض، كان في علامة صغيرة محفورة بدقة جوه قشرة الخشب: شكل نجمة صغيرة خماسية، وجنبها خط محفور على شكل قلب نونو.\n\nلمست ليلى الحفر بصباعها الصغير وحست بحوافه الناعمة، وقالت في سرها بدهشة: «العلامة دي مش مكسورة بالصدفة.. دي محفورة بإيد حد كان قاصد يسيب رسالة! يا ترى مين اللي عملها.. وليه؟»"
+    },
+    {
+      "id": "story_001_p2",
+      "image_asset": "story_001_laila_salim",
+      "layout": "top_illustration_bottom_text",
+      "scene_title": "سليم ينضم للتحقيق",
+      "image_prompt": "Warm, colorful, soft storybook illustration for children ages 4-8. Salim (8yo, messy curly black hair, mustard-yellow shirt with rolled sleeves, tool pouch) rushes into the cobblestone courtyard, kneeling down beside Laila with a small magnifying glass in hand. Both children are examining the carved mark with wide excited eyes. Cozy neighborhood street background. Medium eye-level shot, energetic and playful.",
+      "alt_text": "سليم يحمل عدسة مكبرة وينحني بجوار ليلى لفحص علامة الشجرة في الحارة",
+      "mood_hint": "حماس واكتشاف ومشاركة",
+      "parent_cue": {
+        "text": "❓ اسأل طفلك: لو لقيت علامة سرية زي دي في مكان بتحبه، هتفكر في إيه أول حاجة؟"
+      },
+      "text": "ما عدتش دقيقة واحدة إلا وكان سليم بيجري في الحارة وقميصه الأصفر المستردة المشمر بيتحرك مع الهوا، وجراب الأدوات الصغير على وسطه بيخبط برنة خفيفة. أول ما ليلى نادت عليه: «يا سليم.. تعالى بسرعة شوف اللغز ده!»، وصل سليم على طول وهو بيتنفس بسرعة وحط ركبته على الأرض الحجر.\n\nطلع سليم عدسة مكبرة صغيرة من جيبه وقربها جدًا من الجذع، وبرق بعينيه وقال بحماس كبير: «يا سلام يا ليلى! ده مش حفر عشوائي خالص، بصي كده.. زوايا النجمة متساوية بالمللي، وشكل القلب تحته سهم رفيع جدًا بيشاور على الأرض تحت الجذور!»\n\nطلعت ليلى دفترها على طول وبدأت ترسم العلامة بدقة، وسليم بدأ يقيس المسافة بين العلامة وأكبر جذر للشجرة، وقال: «كده إحنا دخلنا في مغامرة استكشاف رسمية! لازم نجمع أدلة من أصحاب الخبرة في الحارة قبل ما نعمل أي خطوة ثانية.»"
+    },
+    {
+      "id": "story_001_p3",
+      "image_asset": "story_001_ammo_fawzy_workshop",
+      "layout": "top_illustration_bottom_text",
+      "scene_title": "استشارة في ورشة عم فوزي",
+      "image_prompt": "Warm, colorful, soft storybook illustration for children ages 4-8. Ammo Fawzy (middle-aged Egyptian repairman, salt-and-pepper mustache, round wire glasses on his forehead, blue-gray work overalls) smiling warmly in his cozy carpentry workshop, leaning over a wooden workbench with brass gears, pointing toward Teta Nawal's house while Laila and Salim listen intently. Warm amber light, soft wood shavings.",
+      "alt_text": "عم فوزي في ورشته يشير مبتسمًا نحو بيت تيتا نوال وليلى وسليم يستمعان باهتمام",
+      "mood_hint": "دفء وتوجيه حكيم",
+      "parent_cue": {
+        "text": "🎭 قل جملة عم فوزي بنبرة راجل طيب وبيضحك من قلبه بشواربه الكبيرة"
+      },
+      "text": "جري الصاحبان على ورشة عم فوزي، المليانة بروايح الخشب والنشارة وصوت دقات الشواكيش وتروس الساعات القديمة. كان عم فوزي لابس أفروله الأزرق الرمادي، ونظارته المدورة مرفوعة فوق جبهته وشواربه الفضية بتتحرك وهو بيدندن بلحن قديم.\n\nأول ما ليلى ورته رسمة الدفتر وسليم شرح اتجاه السهم، ضحك عم فوزي ضحكة دافية هزت كتافه، ومسح إيده في فوطة الورشة وقال: «يا ولاد الحلال، الشجرة دي أقدم من ورشتي دي وأقدم من عربيتي الكلاسيكية كمان! بس أنا فاكر العلامة دي كويس أوي.. زمان لما كنت قدكم، شفت حد كان بيحب يرسم نفس النجمة دي في كل حتة.»\n\nقربت ليلى وقالت بلهفة: «مين يا عم فوزي؟ قولي بسرعة أرجوك!»، غمز عم فوزي بعينه وشاور بالشاكوش على البيت اللي في آخر الممر وقال: «سر الشجرة مفتاحه عند تيتا نوال.. هي الوحيدة اللي تقدر تقولكم إيه اللي مستخبي تحت الجذور!»"
+    },
+    {
+      "id": "story_001_p4",
+      "image_asset": "story_001_digging_root",
+      "layout": "full_illustration_text",
+      "scene_title": "البحث حول الجذور العريضة",
+      "image_prompt": "Warm, colorful, soft storybook illustration for children ages 4-8. Laila and Salim on their knees in the soft earth beneath the massive, winding roots of the sycamore tree. Salim uses a small wooden gardening spade, while Laila carefully brushes away dry fallen leaves. Felfel the cat watches attentively from a high root above. Dappled afternoon sunlight, rich earthy tones.",
+      "alt_text": "ليلى وسليم يبحثان بين جذور الشجرة الضخمة وينظفان التراب بحثًا عن الدليل",
+      "mood_hint": "ترقب وفضول واجتهاد مشترك",
+      "parent_cue": {
+        "text": "🤔 ماذا تتوقع؟ يا ترى الصندوق هيكون مدفون عميق ولا قريب؟"
+      },
+      "text": "قبل ما يروحوا لتيتا نوال، قرروا يروحوا يتأكدوا من المكان اللي السهم بيشاور عليه تحت الشجرة. ركع سليم على ركبه وطلع جاروف حديقة خشبي صغير من شنطته، وبدأت ليلى تشيل ورق الشجر الناشف بهدوء وحرص شديد عشان ما تأذيش أي نبتة صغيرة طالعة جنب الجذع.\n\nكان فلفل، قط الحارة البرتقالي بأذنه الشمال المقصوصة، قاعد فوق جذر عالي زي الحارس الميداني، بيبص عليهم بعينيه الخضر الواسعة ويهز ديله بفضول كأنه بيشرف على خطة الحفر بنفسه.\n\nوفجأة، بعد ما شال سليم طبقة خفيفة من الرمل والتراب المفكوك، خبط الجاروف في حاجة صلبة عملت صوت رنة معدنية واطية: «طَـق!». بصت ليلى لسليم واتسعت عينيهم هما الاتنين في نفس اللحظة.. في حاجة حقيقية مستخبية هنا فعلاً!"
+    },
+    {
+      "id": "story_001_p5",
+      "image_asset": "story_001_open_box",
+      "layout": "text_over_image",
+      "scene_title": "اكتشاف الصندوق المعدني",
+      "image_prompt": "Warm, colorful, soft storybook illustration for children ages 4-8. Close-up top-down view of children's hands opening a small vintage tin box resting on the grass. Inside the box are an aged folded paper tied with string, a short weathered pencil, three polished turquoise pebbles, and a small brass button. Warm golden afternoon light reflecting off the pebbles.",
+      "alt_text": "صندوق صفيح قديم مفتوح على العشب وبداخله ورقة مربوطة بحبل وأحجار زرقاء لامعة وقلم خشب",
+      "mood_hint": "لحظة دهشة واكتشاف كنز حقيقي",
+      "parent_cue": {
+        "text": "🎭 استنى ثانيتين.. وافتح عينيك بانبهار وأنت بتقرأ محتويات الصندوق!"
+      },
+      "text": "بالراحة خالص، رفع سليم بإيديه الاتنين علبة صفيح صغيرة مستطيلة، كان عليها شوية صدى خفيف من أثر السنين، بس كانت مقفولة بإحكام بشريط قماش قديم. مسحت ليلى التراب من على الغطا، ولقوا نفس علامة النجمة والقلب منقوشة على الغطا المعدني!\n\nفتحت ليلى الصندوق بحذر شديد، وكان جواه كنز من نوع خاص جدًا ما بيتقدرش بفلوس:\n- ورقة كراسة قديمة ومطوية ومربوطة بخيط صوف أصفر.\n- قلم رصاص قصير جدًا ومبري بالسكينة من زمان.\n- تلات حبات حصى ملساء زرقا بتلمع زي الفيروز.\n- وزرار نحاسي صغير منقوش عليه رسمة شمس.\n\nمسك سليم الحصى الزرقا بانبهار وقال: «الحصى دي ملمسها ناعم أوي.. والورقة دي مكتوب فيها إيه يا ليلى؟ يلا نجري لتيتا نوال هي اللي هتفك شفرة الحكاية كلها!»"
+    },
+    {
+      "id": "story_001_p6",
+      "image_asset": "story_001_teta_nawal_paper",
+      "layout": "top_illustration_bottom_text",
+      "scene_title": "حكاية تيتا نوال والذكريات",
+      "image_prompt": "Warm, colorful, soft storybook illustration for children ages 4-8. Teta Nawal (warm elderly grandmother, plum patterned headscarf, soft smile-lines, gold hoop earrings, long dusty-rose dress) sitting on an embroidered sofa in her sunlit living room. She holds the unfolded old paper with joyful nostalgia, smiling down at Laila and Salim. A brass tea tray with mint tea rests on the table.",
+      "alt_text": "تيتا نوال تفتح الورقة القديمة وتبتسم بحنين وسعادة وليلى وسليم يستمعان إليها",
+      "mood_hint": "حنين ودفء عائلي غامر",
+      "parent_cue": {
+        "text": "🎭 اقرأ كلام تيتا نوال بصوت حنون وبطيء مليان ابتسامة وسكينة"
+      },
+      "text": "دخلوا بيت تيتا نوال، اللي ريحته دايمًا ميكس يجنن بين النعناع والقرنفل والبخور الهادي. كانت تيتا نوال قاعدة على كنبتها المفضلة بإيشاربها النبيتي الجميل وحلقانها الدهب الصغيرة، وأول ما شافت العلبة في إيد ليلى، وقفت للحظة وحطت إيدها على قلبها وعينيها لمعت بدموع الفرحة.\n\nأخدت الورقة بيديها الرقيقة وفتحتها على مهل. ظهر خط طفولي مرسوم بحب وألوان شمعية قديمة، وجنب الرسمة جملة مكتوبة بالرصاص:\n«نحن أصدقاء الشجرة.. زرعنا الشتلة دي في يوم الربيع سنة ١٩٦٠، وعاهدنا الحارة إننا نفضل نحبها ونحميها سوا.»\n\nضحكت تيتا نوال بصوتها الحنون وقالت: «يا خبر أبيض يا ولاد! ده خط إيدي أنا وأصحابي لما كنا قدكم بالظبط! كنا خمسة أطفال في الحارة، قررنا نحط علامة لكل حاجة حلوة بنزرعها عشان الذكرى ما تموتش أبدًا.»"
+    },
+    {
+      "id": "story_001_p7",
+      "image_asset": "story_001_teta_story",
+      "layout": "full_illustration_text",
+      "scene_title": "ذكريات الماضي الجميل",
+      "image_prompt": "Warm, colorful, soft storybook illustration for children ages 4-8. Gentle dreamlike scene in soft golden glow: young children from decades past in vintage colorful clothes planting a tiny sapling together in the neighborhood square, laughing and burying their time capsule box. Teta Nawal as a cheerful little girl holding a watering can. Luminous pastel colors, heartwarming.",
+      "alt_text": "مشهد من الماضي لأطفال يزرعون شتلة الشجرة الصغيرة ويضحكون في ساحة الحارة",
+      "mood_hint": "حلم دافئ وجمال الماضي الأصيل",
+      "parent_cue": {
+        "text": "❓ اسأل طفلك: تفتكر الشجرة لما كانت شتلة نونو كانت محتاجة إيه عشان تكبر وتبقى ضخمة كده؟"
+      },
+      "text": "قعدت تيتا نوال تحكيلهم وهي بتشربهم شاي بالنعناع الدافي إزاي كانت الشجرة دي شتلة صغيرة رفيعة جابها أبوها من المشتل في يوم عيد الربيع، وإزاي اتجمع أطفال الحارة كلهم وكانوا بيتناوبوا يسقوها كل يوم العصر بعد ما يخلصوا واجباتهم المدرسية.\n\nوحكتلهم إن الحصى الزرقا دي جابتها صاحبتها من شط النيل كرمز لصفاء المية، والقلم الرصاص هو اللي كتبوا بيه أول حروف أساميهم، والزرار النحاسي كان من جاكتة عم فوزي لما كان لسه ولد صغير بيحب يصلح عجل صحابه في الشارع!\n\nقالت تيتا نوال وهي بتبص في عيون ليلى وسليم: «الشجرة دي كبرت عشان لقت ناس حبوها ورعوها بجد.. وبقت روح الحارة وسر لمتنا كلنا على مدار السنين.»"
+    },
+    {
+      "id": "story_001_p8",
+      "image_asset": "story_001_notebook_drawing",
+      "layout": "top_illustration_bottom_text",
+      "scene_title": "توثيق السر في الدفتر",
+      "image_prompt": "Warm, colorful, soft storybook illustration for children ages 4-8. Laila sitting on the courtyard stone steps sketching a colorful map in her small spiral notebook with colored pencils, while Salim holds a polished turquoise pebble up to the light to see it shine. Felfel purrs happily curled up between their feet. Warm late-afternoon golden hour lighting.",
+      "alt_text": "ليلى ترسم خريطة الحارة في دفترها وسليم يتأمل الحجر الأزرق والقط فلفل نائم بجوارهما",
+      "mood_hint": "إبداع وتركيز وراحة بال",
+      "parent_cue": {
+        "text": "😄 لحظة ممتعة: شوف فلفل نايم ومبسوط إزاي وسط الألوان!"
+      },
+      "text": "نزل ليلى وسليم وقعدوا على درجات السلم الحجري تحت ضل الشجرة. فتحت ليلى صفحة جديدة في دفترها، وبدأت بألوانها الخشب ترسم خريطة الحارة والشجرة الكبيرة في النص، وكتبت جنبها قصة الصندوق وذكريات تيتا نوال بحروف واضحة وجميلة.\n\nوسليم كان ماسك حبة الحصى الزرقا يرفعها في اتجاه نور الشمس عشان يشوف لمعتها، وفلفل نايم بين رجليهم ومطلع صوت خرخرة هادية من كتر الراحة.\n\nقال سليم وهو بيبتسم بحماس: «إحنا كمان لازم نعمل حاجة للمستقبل يا ليلى! زي ما تيتا نوال وأصحابها سابوا لنا السر الجميل ده، إحنا كمان لازم نسيب أثر للأطفال اللي هييجوا بعدنا بعد سنين!»\n\nردت ليلى بفرحة: «فكرة عبقرية يا سليم! هنعمل رسالة جديدة ونحط معاها ذكرى من مغامرتنا النهاردة!»"
+    },
+    {
+      "id": "story_001_p9",
+      "image_asset": "story_001_new_box",
+      "layout": "full_illustration_text",
+      "scene_title": "تجهيز صندوق جديد للأجيال",
+      "image_prompt": "Warm, colorful, soft storybook illustration for children ages 4-8. Laila and Salim together carefully adding a new drawing and a shiny wooden toy gear into the vintage tin box, preparing to tuck it safely back under the tree root. Both children share a conspiratorial, delighted smile. Amber evening glow stretching long warm shadows.",
+      "alt_text": "ليلى وسليم يضعان رسمة جديدة وترس خشبي صغير داخل الصندوق التذكاري",
+      "mood_hint": "فخر ومسؤولية وأمل مشرق",
+      "parent_cue": {
+        "text": "🎭 قلها بصوت واثق ومبهج: الصداقة والذكريات الحلوة بتعيش دايمًا!"
+      },
+      "text": "جاب سليم قطعة خشب صغيرة منحوتة على شكل ترس من ورشة عم فوزي، ورسمت ليلى بورتوريه كرتوني صغير ليها ولسليم وفلفل وهم واقفين جنب الشجرة، وكتبوا في الورقة الجديدة:\n«ليلى وسليم وفلفل حراس الحارة سنة ٢٠٢٦.. بنحب شجرتنا وبنحافظ على سرها الجميل.»\n\nحطوا الرسالة الجديدة جنب رسالة تيتا نوال القديمة، ورجعوا الحصى الزرقا والقلم والزرار النحاسي بكل أمانة، وقفلوا الصندوق الصفيح بإحكام ولفوا عليه شريط قماش جديد وقوي.\n\nرجعوا الصندوق بهدوء لمكانه الآمن تحت الجذر الكبير وغطوه بالتراب الناعم وورق الشجر، واتفقوا إن المكان ده هيفضل أمانة وسر مشترك بينهم وبين الحارة كلها."
+    },
+    {
+      "id": "story_001_p10",
+      "image_asset": "story_001_new_mark",
+      "layout": "top_illustration_bottom_text",
+      "scene_title": "وعد الشجرة الدائم",
+      "image_prompt": "Warm, colorful, soft storybook illustration for children ages 4-8. Wide scenic dusk view of the grand sycamore tree illuminated by gentle glowing street lanterns. Teta Nawal stands by her balcony waving, Ammo Fawzy waves from his shop doorway, and Laila and Salim stand proudly by the tree trunk, looking up at the leafy canopy under a starry twilight sky. Warm, peaceful community atmosphere.",
+      "alt_text": "مشهد ليلي ساحر للحارة تحت أضواء الفوانيس وأهل الحارة يبتسمون حول الشجرة العتيقة",
+      "mood_hint": "طمأنينة وسلام وختام سعيد جداً",
+      "parent_cue": {
+        "text": "🎭 اختم القصة بحضن دافئ لطفلك ونبرة نوم هادية ومريحة"
+      },
+      "text": "مع وقت الغروب، نورت فوانيس الحارة المعلقة بين البلكونات بنور أصفر دافي وجميل. كانت تيتا نوال واقفة في بلكونتها بتبتسم وبترفع إيدها بالتحية، وعم فوزي واقف قدام ورشته بيشرب كوباية الشاي وبيمسي على الرايح والجاي.\n\nوقفت ليلى وسليم جنب جذع الشجرة، وبصوا لفوق لفروعها العالية اللي بتتمايل مع نسيم الليل الهادي كأنها بتشكرهم على محبتهم ورعايتهم.\n\nمسكت ليلى إيد سليم وقالت باعتزاز: «كل شجرة في الدنيا وراها حكاية.. وحكايتنا لسه مكملة!»، وروحوا بيوتهم بقلوب مليانة دفا وفرحة، مستعدين لمغامرة جديدة وشمس صباح تانية في حارة الحكايات."
+    }
+  ]
+}

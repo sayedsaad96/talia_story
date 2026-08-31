@@ -1,0 +1,18 @@
+{
+  "id": "story_026_egy",
+  "slug": "rehlat_felfel_ila_albahr_egy",
+  "title": "رحلة فلفل إلى البحر",
+  "series": "haret_al_hakayat",
+  "language_mode": "egyptian_arabic",
+  "age_band": "4_5",
+  "estimated_minutes": 5,
+  "cover_asset": "cover_story_026",
+  "description": "أول لقاء لفلفل مع الشاطئ والموج والرمل.",
+  "characters": ["felfel"],
+  "themes": ["curiosity", "humor"],
+  "end_question": "تفتكروا فلفل هيعمل إيه لما يشوف الموج أول مرة؟",
+  "story_group_id": "group_026_rehlat_felfel_ila_albahr",
+  "premium": false,
+  "version": 1,
+  "pages": []
+}

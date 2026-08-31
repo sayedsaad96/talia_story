@@ -1,0 +1,40 @@
+{
+  "series": [
+    {
+      "id": "haret_al_hakayat",
+      "title": "حكايات الحارة",
+      "tagline": "كل يوم فيه مغامرة صغيرة.",
+      "description": "حارة مصرية دافية فيها مخبز وشجرة كبيرة وورشة وسطوح، وكل يوم بيحصل فيها حاجة تستحق الحكاية.",
+      "hero_asset": "series_hero_haret_al_hakayat",
+      "accent_color": "#E8804B",
+      "characters": ["laila", "salim", "felfel", "ammo_fawzy", "teta_nawal"]
+    },
+    {
+      "id": "nadi_almustakshifin",
+      "title": "نادي المستكشفين",
+      "tagline": "كل لغز وراه حكاية.",
+      "description": "ليلى وسليم بيحققوا في الألغاز الصغيرة اللي حواليهم، ويكتشفوا حقيقة علمية بسيطة في كل مرة.",
+      "hero_asset": "series_hero_nadi_almustakshifin",
+      "accent_color": "#2E7D74",
+      "characters": ["laila", "salim"]
+    },
+    {
+      "id": "felfel_wa_masayebih",
+      "title": "فلفل ومصايبه",
+      "tagline": "قطة واحدة… وألف مصيبة لذيذة.",
+      "description": "حكايات كوميدية قصيرة عن فلفل، القطة اللي بتملك الحارة في خيالها.",
+      "hero_asset": "series_hero_felfel_wa_masayebih",
+      "accent_color": "#E0A63A",
+      "characters": ["felfel"]
+    },
+    {
+      "id": "hakayat_teta_nawal",
+      "title": "حكايات تيتا نوال",
+      "tagline": "حكمة الجدة في حكاية جديدة كل مرة.",
+      "description": "حكايات فصحى مستوحاة من التراث، بترويها تيتا نوال بدفء وخيال.",
+      "hero_asset": "series_hero_hakayat_teta_nawal",
+      "accent_color": "#7A4B6B",
+      "characters": ["teta_nawal"]
+    }
+  ]
+}

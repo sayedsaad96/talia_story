@@ -1,0 +1,17 @@
+{
+  "id": "story_014",
+  "slug": "maktabat_alreeh",
+  "title": "مكتبة الريح",
+  "series": "hakayat_teta_nawal",
+  "language_mode": "msa_simplified",
+  "age_band": "8_plus",
+  "estimated_minutes": 10,
+  "cover_asset": "cover_story_014",
+  "description": "مكتبة خيالية لا تفتح أبوابها إلا لمن يعيد كتابًا ضائعًا إلى صاحبه.",
+  "characters": ["teta_nawal"],
+  "themes": ["honesty", "curiosity"],
+  "end_question": "لو كان لديك كتاب ضائع، لمن تحب أن تعيده؟",
+  "premium": false,
+  "version": 1,
+  "pages": []
+}

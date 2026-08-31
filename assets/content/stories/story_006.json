@@ -1,0 +1,17 @@
+{
+  "id": "story_006",
+  "slug": "youm_min_gheir_mobile",
+  "title": "يوم من غير موبايل",
+  "series": "haret_al_hakayat",
+  "language_mode": "egyptian_arabic",
+  "age_band": "6_7",
+  "estimated_minutes": 6,
+  "cover_asset": "cover_story_006",
+  "description": "انقطاع الشحن يحول يومًا مملًا لمغامرة ألعاب جماعية في الحارة.",
+  "characters": ["laila", "salim"],
+  "themes": ["cooperation"],
+  "end_question": "لو يومك من غير موبايل، هتلعبوا إيه؟",
+  "premium": false,
+  "version": 1,
+  "pages": []
+}

@@ -1,0 +1,18 @@
+{
+  "id": "story_027_msa",
+  "slug": "alfanous_alazi_lam_yodee_msa",
+  "title": "الفانوس الذي لم يضئ",
+  "series": "haret_al_hakayat",
+  "language_mode": "msa_simplified",
+  "age_band": "6_7",
+  "estimated_minutes": 7,
+  "cover_asset": "cover_story_027",
+  "description": "في ليلة رمضانية، فانوس معطل يدفع الأطفال إلى صنع بديل يدوي جميل.",
+  "characters": ["laila", "salim"],
+  "themes": ["persistence", "family_connection"],
+  "end_question": "لو تعطل الفانوس عندك، كيف تصنع فانوسًا بديلًا؟",
+  "story_group_id": "group_027_alfanous_alazi_lam_yodee",
+  "premium": false,
+  "version": 1,
+  "pages": []
+}

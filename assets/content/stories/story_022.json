@@ -1,0 +1,17 @@
+{
+  "id": "story_022",
+  "slug": "sondoq_alhikayat_alnaqis",
+  "title": "صندوق الحكايات الناقص",
+  "series": "hakayat_teta_nawal",
+  "language_mode": "msa_simplified",
+  "age_band": "8_plus",
+  "estimated_minutes": 10,
+  "cover_asset": "cover_story_022",
+  "description": "كل شخص يضيف جزءًا من قصة حتى تكتمل بفضل التعاون.",
+  "characters": ["teta_nawal"],
+  "themes": ["cooperation"],
+  "end_question": "لو أضفت جزءًا من قصة، بماذا تبدأه؟",
+  "premium": false,
+  "version": 1,
+  "pages": []
+}

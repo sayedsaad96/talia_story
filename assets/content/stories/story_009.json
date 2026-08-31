@@ -1,0 +1,17 @@
+{
+  "id": "story_009",
+  "slug": "alyoum_ali_almakhbaz_itlakhbat_fih",
+  "title": "اليوم اللي المخبز اتلخبط فيه",
+  "series": "haret_al_hakayat",
+  "language_mode": "egyptian_arabic",
+  "age_band": "6_7",
+  "estimated_minutes": 8,
+  "cover_asset": "cover_story_009",
+  "description": "بطاقات الطلبات تتبدل والأطفال يساعدون في حل الفوضى.",
+  "characters": ["laila", "salim"],
+  "themes": ["cooperation", "responsibility"],
+  "end_question": "لو كنتوا في المخبز، كنتوا هتساعدوا إزاي؟",
+  "premium": false,
+  "version": 1,
+  "pages": []
+}

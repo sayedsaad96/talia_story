@@ -1,0 +1,18 @@
+{
+  "id": "story_030_egy",
+  "slug": "alqitta_walqamar_egy",
+  "title": "القطة والقمر",
+  "series": "hakayat_teta_nawal",
+  "language_mode": "egyptian_arabic",
+  "age_band": "4_5",
+  "estimated_minutes": 5,
+  "cover_asset": "cover_story_030",
+  "description": "فلفل يحاول يمسك بانعكاس القمر، وفي الآخر يكتشف متعة مراقبته بس.",
+  "characters": ["felfel"],
+  "themes": ["curiosity"],
+  "end_question": "تفتكروا فلفل هيمسك القمر في الآخر؟",
+  "story_group_id": "group_030_alqitta_walqamar",
+  "premium": false,
+  "version": 1,
+  "pages": []
+}

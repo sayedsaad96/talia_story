@@ -1,0 +1,17 @@
+{
+  "id": "story_005",
+  "slug": "sot_foq_alsatah",
+  "title": "صوت فوق السطح",
+  "series": "haret_al_hakayat",
+  "language_mode": "egyptian_arabic",
+  "age_band": "6_7",
+  "estimated_minutes": 7,
+  "cover_asset": "cover_story_005",
+  "description": "الأطفال يسمعوا صوت غريب بالليل ويكتشفوا عصفورًا عالقًا وسط أشياء قديمة.",
+  "characters": ["laila", "salim"],
+  "themes": ["curiosity", "kindness"],
+  "end_question": "لو سمعتوا صوت غريب بالليل، هتعملوا إيه؟",
+  "premium": false,
+  "version": 1,
+  "pages": []
+}

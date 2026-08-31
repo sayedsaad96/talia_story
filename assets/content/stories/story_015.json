@@ -1,0 +1,113 @@
+{
+  "id": "story_015",
+  "slug": "alnahla_ali_nesyat_altareeq",
+  "title": "النحلة التي نسيت الطريق",
+  "series": "hakayat_teta_nawal",
+  "language_mode": "msa_simplified",
+  "age_band": "4_5",
+  "estimated_minutes": 5,
+  "cover_asset": "cover_story_015",
+  "description": "زوزو النحلة الصغيرة اللطيفة تطير بعيدًا خلف فراشة ملونة وتنسى طريق العودة، لكنها تستخدم حواسها الذكية وتتبع روائح النعناع وزهور الليمون لتعود بأمان إلى خلية العسل الدافئة.",
+  "characters": ["teta_nawal"],
+  "themes": ["persistence", "senses", "nature", "home", "cooperation"],
+  "end_question": "ما هي العلامات والروائح الجميلة التي تساعدك على معرفة طريق بيتك؟",
+  "activity": {
+    "type": "sensory_prompt",
+    "prompt": "استنشق الهواء بعمق وحاول أن تشم رائحة زهرة أو فاكهة قريبة منك في الغرفة!"
+  },
+  "premium": false,
+  "version": 2,
+  "pages": [
+    {
+      "id": "story_015_p1",
+      "image_asset": "story_015_morning_garden",
+      "layout": "full_illustration_text",
+      "scene_title": "زوزو في حديقة الصباح",
+      "image_prompt": "Warm, colorful, soft storybook illustration for children ages 4-8. Little Zozo the bee flying happily from blossom to blossom in a sun-drenched flower garden filled with colorful daisies, lavender, and orange blossoms. She carries a tiny wooden pollen bucket. Cheerful, vibrant morning colors and bright sky.",
+      "alt_text": "النحلة زوزو تطير بين أزهار الحديقة الملونة وتحمل دلوًا خشبيًا صغيرًا لجمع الرحيق",
+      "mood_hint": "بهجة ونشاط وانتعاش صباحي",
+      "parent_cue": {
+        "text": "🎭 قلد صوت طنين النحلة اللطيفة: زززززز.. زززززز في الحديقة!"
+      },
+      "text": "فِي صَبَاحٍ مُشْرِقٍ وَجَمِيلٍ، خَرَجَتْ زُوزُو، النَّحْلَةُ الصَّغِيرَةُ ذَاتُ الْخُطُوطِ الصَّفْرَاءِ وَالسَّوْدَاءِ اللَّامِعَةِ، تَرْقُصُ فِي الْهَوَاءِ بِأَجْنِحَتِهَا الشَّفَّافَةِ الرَّقِيقَةِ.\n\nكَانَتْ زُوزُو تَحْمِلُ دَلْوًا خَشَبِيًّا صَغِيرًا، وَتَتَنَقَّلُ بَيْنَ زُهُورِ الْيَاسَمِينِ وَالْأَقْحُوَانِ الْعَطِرَةِ، تَمْتَصُّ قَطَرَاتِ الرَّحِيقِ السُّكَّرِيَّةِ اللَّذِيذَةِ.\n\nقَالَتْ زُوزُو بِصَوْتِهَا الرَّنَّانِ: «زِزِزْ.. زِزِزْ! يَا لَهُ مِنْ يَوْمٍ رَائِعٍ لِجَمْعِ الْعَسَلِ لِأَخَوَاتِي فِي الْخَلِيَّةِ!»"
+    },
+    {
+      "id": "story_015_p2",
+      "image_asset": "story_015_blue_butterfly",
+      "layout": "top_illustration_bottom_text",
+      "scene_title": "اللعب مع الفراشة الزرقاء",
+      "image_prompt": "Warm, colorful, soft storybook illustration for children ages 4-8. Zozo the bee cheerfully following a graceful shimmering sky-blue butterfly over a tall stone garden wall. Zozo is laughing with wings buzzing in a playful blur. Sunbeams stream between olive branches. Playful, adventurous motion.",
+      "alt_text": "زوزو تطير وراء فراشة زرقاء جميلة فوق جدار الحديقة الحجري وتضحك بمرح",
+      "mood_hint": "مرح ومطاردة لطيفة بين الزهور",
+      "parent_cue": {
+        "text": "😄 رفرف بأصابعك كأنها أجنحة فراشة تطير في الهواء!"
+      },
+      "text": "وَفِيمَا كَانَتْ زُوزُو تَمْلَأُ دَلْوَهَا، مَرَّتْ بِقُرْبِهَا فَرَاشَةٌ زَرْقَاءُ كَبِيرَةٌ تَلْمَعُ جَنَاحَاهَا فِي ضَوْءِ الشَّمْسِ كَقِطْعَةٍ مِنَ السَّمَاءِ الصَّافِيَةِ.\n\nلَوَّحَتِ الْفَرَاشَةُ لِزُوزُو وَطَارَتْ فَوْقَ سُورِ الْحَدِيقَةِ الْحَجَرِيِّ الْعَالِي. فَرِحَتْ زُوزُو وَانْطَلَقَتْ خَلْفَهَا تَلْعَبُ وَتَدُورُ فِي الْهَوَاءِ، تَعْلُو وَتَهْبِطُ مَعَهَا فِي سِبَاقٍ مُمَتِّعٍ.\n\nطَارَتْ زُوزُو وَطَارَتْ.. حَتَّى ابْتَعَدَتْ كَثِيرًا عَنْ رَوْضَتِهَا الْمَأْلُوفَةِ دُونَ أَنْ تَنْتَبِهَ!"
+    },
+    {
+      "id": "story_015_p3",
+      "image_asset": "story_015_lost_look",
+      "layout": "full_illustration_text",
+      "scene_title": "أين طريق الخلية؟",
+      "image_prompt": "Warm, colorful, soft storybook illustration for children ages 4-8. Zozo perched on a broad green fig leaf, tapping her tiny chin with one foot in thoughtful wonder, looking around at unfamiliar tall sunflowers. She is not frightened, only curious and thinking carefully. Friendly garden bugs watching kindly.",
+      "alt_text": "النحلة زوزو تقف على ورقة تين خضراء وتضع يدها على ذقنها تفكر أين يقع بيتها",
+      "mood_hint": "تفكير هادئ وبحث ذكي دون خوف",
+      "parent_cue": {
+        "text": "🤔 اسأل طفلك: لو نسيت مكان لعبتك، ماذا تفعل؟ هل تبكي أم تفكر وتبحث؟"
+      },
+      "text": "وَقَفَتِ الْفَرَاشَةُ الزَّرْقَاءُ عَلَى شَجَرَةٍ عَالِيَةٍ ثُمَّ لَوَّحَتْ بِوَدَاعٍ وَطَارَتْ بَعِيدًا. وَقَفَتْ زُوزُو عَلَى وَرَقَةِ تِينٍ عَرِيضَةٍ وَنَظَرَتْ حَوْلَهَا فِي دَهْشَةٍ!\n\nكَانَتِ الزُّهُورُ هُنَا غَرِيبَةً وَطَوِيلَةً.. دَوَّارُ الشَّمْسِ كَبِيرٌ جِدًّا، وَالْأَشْجَارُ مُخْتَلِفَةٌ. لَمْ تَرَ زُوزُو خَلِيَّتَهَا الْخَشَبِيَّةَ الدَّافِئَةَ فِي أَيِّ مَكَانٍ!\n\nقَالَتْ زُوزُو لِنَفْسِهَا بِشَجَاعَةٍ: «أَنَا نَحْلَةٌ ذَكِيَّةٌ وَلَنْ أَخَافَ.. سَأَسْتَخْدِمُ قُوَّةَ حَوَاسِّي لِأَجِدَ طَرِيقِي إِلَى الْبَيْتِ!»"
+    },
+    {
+      "id": "story_015_p4",
+      "image_asset": "story_015_sniffing_scent",
+      "layout": "text_over_image",
+      "scene_title": "اتباع رائحة النعناع الزكية",
+      "image_prompt": "Warm, colorful, soft storybook illustration for children ages 4-8. Close-up of Zozo the bee closing her eyes with a delighted smile, her antennae wiggling as she catches the fresh aroma of mint leaves. Delicate mint-green scent spirals drift through the air, showing her the way.",
+      "alt_text": "زوزو تغمض عينيها وتبتسم وتشتم رائحة النعناع الأخضر المنعش وقرون استشعارها تتحرك بذكاء",
+      "mood_hint": "اكتشاف رائع ورائحة منعشة",
+      "parent_cue": {
+        "text": "🎭 اغلق عينيك واشتم الهواء بعمق: ممممم.. رائحة نعناع طازج!"
+      },
+      "text": "أَغْمَضَتْ زُوزُو عَيْنَيْهَا الصَّغِيرَتَيْنِ، وَحَرَّكَتْ قَرْنَيِ الِاسْتِشْعَارِ فِي الْهَوَاءِ بِلُطْفٍ. بَدَأَتْ تَشْتَمُّ رَوَائِحَ النَّسِيمِ بِتَرْكِيزٍ شَدِيدٍ.\n\n«شَــمْ.. شَــمْ.. شَــمْ!».. وَفَجْأَةً، لَمَسَتْ أَنْفَهَا رَائِحَةٌ مَأْلُوفَةٌ وَمُنْعِشَةٌ جِدًّا: إِنَّهَا رَائِحَةُ حَوْضِ النَّعْنَاعِ الْأَخْضَرِ الَّذِي تَزْرَعُهُ تِيتَا نَوَال قُرْبَ بَابِ الْحَدِيقَةِ!\n\nفَتَحَتْ زُوزُو عَيْنَيْهَا بِسَعَادَةٍ وَقَالَتْ: «وَجَدْتُ أَوَّلَ خَيْطٍ! طَرِيقُ النَّعْنَاعِ يَقُودُنِي إِلَى الْأَمَامِ!»، وَطَارَتْ فِي اتِّجَاهِ الرَّائِحَةِ الزَّكِيَّةِ."
+    },
+    {
+      "id": "story_015_p5",
+      "image_asset": "story_015_lemon_tree",
+      "layout": "top_illustration_bottom_text",
+      "scene_title": "التعرف على شجرة الليمون",
+      "image_prompt": "Warm, colorful, soft storybook illustration for children ages 4-8. Zozo flying past a magnificent lemon tree brimming with bright yellow lemons and fragrant white blossoms. Zozo claps her little hands in joy as she recognizes the familiar lemon tree near her garden home. Warm sunny afternoon light.",
+      "alt_text": "شجرة ليمون صفراء جميلة مليئة بالزهور البيضاء وزوزو تصفق بيديها فرحًا لأنها تعرفت عليها",
+      "mood_hint": "فرحة الاهتداء والاقتراب من الهدف",
+      "parent_cue": {
+        "text": "😄 صفق بيدك مع زوزو: هيه! اقتربنا من الخلية!"
+      },
+      "text": "عِنْدَمَا وَصَلَتْ زُوزُو إِلَى حَوْضِ النَّعْنَاعِ، رَأَتْ عَلَامَةً ثَانِيَةً جَمِيلَةً: شَجَرَةَ اللَّيْمُونِ الْكَبِيرَةَ الْمَلِيئَةَ بِاللَّيْمُونِ الْأَصْفَرِ الْبَرَّاقِ وَالزُّهُورِ الْبَيْضَاءِ الْفَوَّاحَةِ.\n\nكَانَتْ زُوزُو تَعْرِفُ هَذِهِ الشَّجَرَةَ جَيِّدًا؛ فَخَلِيَّةُ الْعَسَلِ تَقَعُ تَمَامًا خَلْفَ ظِلِّ أَغْصَانِهَا الْخَضْرَاءِ الْوَارِفَةِ!\n\nصَفَّقَتْ زُوزُو بِكُفُوفِهَا الصَّغِيرَةِ فَرَحًا، وَأَطْلَقَتْ طَنِينًا مُرْتَفِعًا مَلِيئًا بِالْبَهْجَةِ: «زِزِزْ.. زِزِزْ! لَقَدْ قَرُبْتُ مِنَ الْوُصُولِ!»"
+    },
+    {
+      "id": "story_015_p6",
+      "image_asset": "story_015_beehive_seen",
+      "layout": "full_illustration_text",
+      "scene_title": "رؤية الخلية الذهبية السعيدة",
+      "image_prompt": "Warm, colorful, soft storybook illustration for children ages 4-8. Wide garden view showing the warm wooden beehive tucked safely under the shade of a flowering jasmine arbor. Symmetrical hexagonal honeycombs glow with golden honey. Friendly sister bees wave happily from the entrance as Zozo approaches.",
+      "alt_text": "خلية النحل الخشبية الدافئة تظهر تحت عرائش الياسمين والنحلات يلوحن بالتحية لزوزو القادمة",
+      "mood_hint": "دفء وأمان وترحيب عائلي رائع",
+      "parent_cue": {
+        "text": "🎭 قلد تلويح النحلات الصغيرات بأيديهن ترحيبًا بزوزو!"
+      },
+      "text": "وَخَلْفَ شَجَرَةِ اللَّيْمُونِ، لَمَعَتِ الْخَلِيَّةُ الْخَشَبِيَّةُ الْجَمِيلَةُ الْمُسْتَقِرَّةُ تَحْتَ عَرِيشَةِ الْيَاسَمِينِ. كَانَتْ عُيُونُ الْعَسَلِ السُّدَاسِيَّةُ تَتَوَهَّجُ بِلَوْنِ الذَّهَبِ الصَّافِي.\n\nوَقَفَتْ أَخَوَاتُ زُوزُو عِنْدَ بَابِ الْخَلِيَّةِ، يُرَفْرِفْنَ بِأَجْنِحَتِهِنَّ وَيُلَوِّحْنَ لَهَا بِتَرْحِيبٍ حَارٍّ: «أَهْلًا بِكِ يَا زُوزُو الشُّجَاعَةَ! لَقَدِ اشْتَقْنَا إِلَيْكِ!».\n\nهَبَطَتْ زُوزُو بِخِفَّةٍ عَلَى عَتَبَةِ الْخَلِيَّةِ، وَهِيَ تَحْمِلُ دَلْوَهَا الْمَلِيءَ بِأَطْيَبِ رَحِيقِ الْأَزْهَارِ."
+    },
+    {
+      "id": "story_015_p7",
+      "image_asset": "story_015_safe_home",
+      "layout": "top_illustration_bottom_text",
+      "scene_title": "الوصول بسلام ومشاركة العسل",
+      "image_prompt": "Warm, colorful, soft storybook illustration for children ages 4-8. Zozo safely inside the cozy, warm amber glow of the beehive, sharing sweet nectar with her bee friends. Everyone is smiling and buzzing with contentment. Cozy, snug ending with golden honey lighting.",
+      "alt_text": "زوزو داخل الخلية الدافئة المحاطة بضوء العسل الذهبي تتناول الطعام مع صديقاتها بسعادة",
+      "mood_hint": "شبع وسرور ونوم مريح دافئ",
+      "parent_cue": {
+        "text": "🎭 اختم القصة بصوت ناعم: بالذكاء والانتباه.. نصل دائمًا إلى بيوتنا بأمان!"
+      },
+      "text": "دَخَلَتْ زُوزُو إِلَى دِفْءِ الْخَلِيَّةِ، وَصَبَّتِ الرَّحِيقَ مَعَ صَدِيقَاتِهَا، فَتَحَوَّلَ كُلُّهُ إِلَى عَسَلٍ شَهِيٍّ وَحُلْوٍ يَشْفِي وَيُسْعِدُ الْجَمِيعَ.\n\nقَالَتْ لَهَا الْمَلِكَةُ الطَّيِّبَةُ وَهِيَ تَبْتَسِمُ: «أَحْسَنْتِ يَا زُوزُو.. لَمْ تَسْتَسْلِمِي لِلْحَيْرَةِ، وَاسْتَخْدَمْتِ عَقْلَكِ وَحَوَاسَّكِ لِتَعُودِي إِلَى بَيْتِكِ بَطَلَةً مُنْتَصِرَةً».\n\nوَفِي الْمَسَاءِ، نَامَتْ زُوزُو بَيْنَ أَخَوَاتِهَا فِي أَمَانٍ وَاطْمِئْنَانٍ، تَحْلُمُ بِأَزْهَارِ الْغَدِ الْجَمِيلَةِ وَهِيَ تَعْلَمُ أَنَّ الطَّرِيقَ إِلَى الْبَيْتِ مَحْفُورٌ دَائِمًا فِي قَلْبِهَا الذَّكِيِّ."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "story_017",
+  "slug": "alrisala_taht_alrimal",
+  "title": "الرسالة تحت الرمال",
+  "series": "nadi_almustakshifin",
+  "language_mode": "msa_simplified",
+  "age_band": "8_plus",
+  "estimated_minutes": 9,
+  "cover_asset": "cover_story_017",
+  "description": "أثر قديم يقود إلى صندوق رسائل عائلية لا كنز ذهبي.",
+  "characters": ["laila", "salim"],
+  "themes": ["family_connection", "curiosity"],
+  "end_question": "أي كنز يهمك أكثر: الذهب أم الذكريات؟",
+  "premium": false,
+  "version": 1,
+  "pages": []
+}

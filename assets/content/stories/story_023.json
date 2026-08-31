@@ -1,0 +1,17 @@
+{
+  "id": "story_023",
+  "slug": "ayna_ikhtafa_sot_alsada",
+  "title": "أين اختفى صوت الصدى؟",
+  "series": "nadi_almustakshifin",
+  "language_mode": "msa_simplified",
+  "age_band": "8_plus",
+  "estimated_minutes": 9,
+  "cover_asset": "cover_story_023",
+  "description": "رحلة بسيطة لفهم الصدى واختلاف الأماكن.",
+  "characters": ["laila", "salim"],
+  "themes": ["curiosity"],
+  "end_question": "أين سمعت صدى صوتك من قبل؟",
+  "premium": false,
+  "version": 1,
+  "pages": []
+}

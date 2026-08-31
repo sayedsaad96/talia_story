@@ -1,0 +1,17 @@
+{
+  "id": "story_020",
+  "slug": "loghz_alzil_alqaseer",
+  "title": "لغز الظل القصير",
+  "series": "nadi_almustakshifin",
+  "language_mode": "msa_simplified",
+  "age_band": "6_7",
+  "estimated_minutes": 7,
+  "cover_asset": "cover_story_020",
+  "description": "لغز يتغير حله حسب وقت النهار وطول الظلال.",
+  "characters": ["laila", "salim"],
+  "themes": ["curiosity"],
+  "end_question": "في أي وقت من اليوم يكون ظلك أطول؟",
+  "premium": false,
+  "version": 1,
+  "pages": []
+}

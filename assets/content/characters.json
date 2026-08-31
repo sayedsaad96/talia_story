@@ -1,0 +1,52 @@
+{
+  "characters": [
+    {
+      "id": "laila",
+      "name": "ليلى",
+      "series": "haret_al_hakayat",
+      "short_description": "بنت فضولية بتلاحظ التفاصيل اللي حد تانى ممكن يفوتها.",
+      "portrait_asset": "character_laila",
+      "accent_color": "#E8804B"
+    },
+    {
+      "id": "salim",
+      "name": "سليم",
+      "series": "haret_al_hakayat",
+      "short_description": "طفل مخترع بيحول أي حاجة حواليه لحل ذكي.",
+      "portrait_asset": "character_salim",
+      "accent_color": "#2E7D74"
+    },
+    {
+      "id": "felfel",
+      "name": "فلفل",
+      "series": "haret_al_hakayat",
+      "short_description": "قطة الحارة اللي حابة تحس إنها هي صاحبة القرار.",
+      "portrait_asset": "character_felfel",
+      "accent_color": "#E0A63A"
+    },
+    {
+      "id": "ammo_fawzy",
+      "name": "عم فوزي",
+      "series": "haret_al_hakayat",
+      "short_description": "ترزي الحارة ومخترعها، بيصنع أجهزة بسيطة بنتائج غير متوقعة.",
+      "portrait_asset": "character_ammo_fawzy",
+      "accent_color": "#C3612F"
+    },
+    {
+      "id": "teta_nawal",
+      "name": "تيتا نوال",
+      "series": "haret_al_hakayat",
+      "short_description": "جدة الحارة وراوية حكاياتها، بتوصل الحكمة بحب وضحك.",
+      "portrait_asset": "character_teta_nawal",
+      "accent_color": "#7A4B6B"
+    },
+    {
+      "id": "yousef",
+      "name": "يوسف",
+      "series": "hakayat_teta_nawal",
+      "short_description": "طفل فضولي يقود قارباً صفيراً في حكايات تيتا نوال.",
+      "portrait_asset": "character_yousef",
+      "accent_color": "#3D8FB5"
+    }
+  ]
+}

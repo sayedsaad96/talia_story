@@ -1,0 +1,17 @@
+{
+  "id": "story_007",
+  "slug": "felfel_walhizaa_algdid",
+  "title": "فلفل والحذاء الجديد",
+  "series": "felfel_wa_masayebih",
+  "language_mode": "egyptian_arabic",
+  "age_band": "4_5",
+  "estimated_minutes": 3,
+  "cover_asset": "cover_story_007",
+  "description": "فلفل يقرر إن صندوق الحذاء الجديد بيته الرسمي.",
+  "characters": ["felfel"],
+  "themes": ["humor"],
+  "end_question": "تفتكروا فلفل هيسيب الصندوق ولا لأ؟",
+  "premium": false,
+  "version": 1,
+  "pages": []
+}

@@ -1,0 +1,17 @@
+{
+  "id": "story_019",
+  "slug": "altair_ali_khaf_min_alghinaa",
+  "title": "الطائر الذي خاف من الغناء",
+  "series": "hakayat_teta_nawal",
+  "language_mode": "msa_simplified",
+  "age_band": "4_5",
+  "estimated_minutes": 5,
+  "cover_asset": "cover_story_019",
+  "description": "طائر صغير يتعلم أن صوته لا يحتاج أن يشبه أصوات الآخرين.",
+  "characters": ["teta_nawal"],
+  "themes": ["empathy"],
+  "end_question": "ما الشيء الذي تفعله بطريقتك الخاصة والمختلفة؟",
+  "premium": false,
+  "version": 1,
+  "pages": []
+}

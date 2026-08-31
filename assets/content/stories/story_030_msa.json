@@ -1,0 +1,18 @@
+{
+  "id": "story_030_msa",
+  "slug": "alqitta_walqamar_msa",
+  "title": "القطة والقمر",
+  "series": "hakayat_teta_nawal",
+  "language_mode": "msa_simplified",
+  "age_band": "4_5",
+  "estimated_minutes": 5,
+  "cover_asset": "cover_story_030",
+  "description": "قطة خيالية تحاول الإمساك بانعكاس القمر، فتكتشف متعة مراقبته فقط.",
+  "characters": ["felfel"],
+  "themes": ["curiosity"],
+  "end_question": "هل تظن أن القطة ستستطيع الإمساك بالقمر؟",
+  "story_group_id": "group_030_alqitta_walqamar",
+  "premium": false,
+  "version": 1,
+  "pages": []
+}

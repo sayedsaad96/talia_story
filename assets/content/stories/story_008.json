@@ -1,0 +1,17 @@
+{
+  "id": "story_008",
+  "slug": "kora_fi_albalkona_alghalat",
+  "title": "كورة في البلكونة الغلط",
+  "series": "haret_al_hakayat",
+  "language_mode": "egyptian_arabic",
+  "age_band": "6_7",
+  "estimated_minutes": 6,
+  "cover_asset": "cover_story_008",
+  "description": "محاولة استرجاع كرة تتحول لسلسلة تعارف لطيفة مع جيران جدد.",
+  "characters": ["laila", "salim"],
+  "themes": ["friendship", "respect"],
+  "end_question": "تعرفوا جيران جدد إزاي في حارتكم؟",
+  "premium": false,
+  "version": 1,
+  "pages": []
+}

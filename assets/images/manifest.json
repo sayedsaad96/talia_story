@@ -1,0 +1,658 @@
+{
+  "version": 1,
+  "last_updated": "2026-08-31",
+  "base_path": "assets/images/stories",
+  "asset_naming_rule": "assets/images/stories/<asset_key>.webp",
+  "stories": {
+    "story_001": {
+      "title": "سر الشجرة الكبيرة",
+      "cover": {
+        "asset_key": "cover_story_001",
+        "file_path": "assets/images/stories/cover_story_001.webp",
+        "status": "ready"
+      },
+      "scenes": [
+        {
+          "scene_id": "story_001_p1",
+          "asset_key": "story_001_tree_mark",
+          "file_path": "assets/images/stories/story_001_tree_mark.webp",
+          "title": "علامة الصباح الغامضة",
+          "status": "ready"
+        },
+        {
+          "scene_id": "story_001_p2",
+          "asset_key": "story_001_laila_salim",
+          "file_path": "assets/images/stories/story_001_laila_salim.webp",
+          "title": "سليم ينضم للتحقيق",
+          "status": "ready"
+        },
+        {
+          "scene_id": "story_001_p3",
+          "asset_key": "story_001_ammo_fawzy_workshop",
+          "file_path": "assets/images/stories/story_001_ammo_fawzy_workshop.webp",
+          "title": "استشارة في ورشة عم فوزي",
+          "status": "ready"
+        },
+        {
+          "scene_id": "story_001_p4",
+          "asset_key": "story_001_digging_root",
+          "file_path": "assets/images/stories/story_001_digging_root.webp",
+          "title": "البحث حول الجذور",
+          "status": "ready"
+        },
+        {
+          "scene_id": "story_001_p5",
+          "asset_key": "story_001_open_box",
+          "file_path": "assets/images/stories/story_001_open_box.webp",
+          "title": "اكتشاف الصندوق المعدني",
+          "status": "ready"
+        },
+        {
+          "scene_id": "story_001_p6",
+          "asset_key": "story_001_teta_nawal_paper",
+          "file_path": "assets/images/stories/story_001_teta_nawal_paper.webp",
+          "title": "حكاية تيتا نوال",
+          "status": "ready"
+        },
+        {
+          "scene_id": "story_001_p7",
+          "asset_key": "story_001_teta_story",
+          "file_path": "assets/images/stories/story_001_teta_story.webp",
+          "title": "ذكريات الماضي الجميل",
+          "status": "ready"
+        },
+        {
+          "scene_id": "story_001_p8",
+          "asset_key": "story_001_notebook_drawing",
+          "file_path": "assets/images/stories/story_001_notebook_drawing.webp",
+          "title": "توثيق السر في الدفتر",
+          "status": "pending"
+        },
+        {
+          "scene_id": "story_001_p9",
+          "asset_key": "story_001_new_box",
+          "file_path": "assets/images/stories/story_001_new_box.webp",
+          "title": "تجهيز صندوق جديد",
+          "status": "pending"
+        },
+        {
+          "scene_id": "story_001_p10",
+          "asset_key": "story_001_new_mark",
+          "file_path": "assets/images/stories/story_001_new_mark.webp",
+          "title": "وعد الشجرة الدائم",
+          "status": "pending"
+        }
+      ]
+    },
+    "story_002": {
+      "title": "فلفل والسمكة المستحيلة",
+      "cover": {
+        "asset_key": "cover_story_002",
+        "file_path": "assets/images/stories/cover_story_002.webp",
+        "status": "ready"
+      },
+      "scenes": [
+        {
+          "scene_id": "story_002_p1",
+          "asset_key": "story_002_morning_smell",
+          "file_path": "assets/images/stories/story_002_morning_smell.webp",
+          "title": "فلفل يشم رائحة سمك",
+          "status": "pending"
+        },
+        {
+          "scene_id": "story_002_p2",
+          "asset_key": "story_002_fish_spotting",
+          "file_path": "assets/images/stories/story_002_fish_spotting.webp",
+          "title": "رؤية السمكة العجيبة",
+          "status": "pending"
+        },
+        {
+          "scene_id": "story_002_p3",
+          "asset_key": "story_002_climbing_attempt",
+          "file_path": "assets/images/stories/story_002_climbing_attempt.webp",
+          "title": "محاولة التسلق المضحكة",
+          "status": "pending"
+        },
+        {
+          "scene_id": "story_002_p4",
+          "asset_key": "story_002_the_jump",
+          "file_path": "assets/images/stories/story_002_the_jump.webp",
+          "title": "القفزة الكبيرة في الهواء",
+          "status": "pending"
+        },
+        {
+          "scene_id": "story_002_p5",
+          "asset_key": "story_002_laundry_basket",
+          "file_path": "assets/images/stories/story_002_laundry_basket.webp",
+          "title": "هبوط ناعم في السلة",
+          "status": "pending"
+        },
+        {
+          "scene_id": "story_002_p6",
+          "asset_key": "story_002_teta_treat",
+          "file_path": "assets/images/stories/story_002_teta_treat.webp",
+          "title": "وجبة حقيقية لذيذة",
+          "status": "pending"
+        },
+        {
+          "scene_id": "story_002_p7",
+          "asset_key": "story_002_sleepy_cat",
+          "file_path": "assets/images/stories/story_002_sleepy_cat.webp",
+          "title": "نوم هادئ وشبعان",
+          "status": "pending"
+        }
+      ]
+    },
+    "story_003": {
+      "title": "اختراع عم فوزي اللي ما بيقفش",
+      "cover": {
+        "asset_key": "cover_story_003",
+        "file_path": "assets/images/stories/cover_story_003.webp",
+        "status": "pending"
+      },
+      "scenes": [
+        {
+          "scene_id": "story_003_p1",
+          "asset_key": "story_003_workshop_morning",
+          "file_path": "assets/images/stories/story_003_workshop_morning.webp",
+          "title": "صباح في ورشة النجارة",
+          "status": "pending"
+        },
+        {
+          "scene_id": "story_003_p2",
+          "asset_key": "story_003_first_start",
+          "file_path": "assets/images/stories/story_003_first_start.webp",
+          "title": "أول تدويرة للاختراع",
+          "status": "pending"
+        },
+        {
+          "scene_id": "story_003_p3",
+          "asset_key": "story_003_rolling_out",
+          "file_path": "assets/images/stories/story_003_rolling_out.webp",
+          "title": "الاختراع يجري في الحارة",
+          "status": "pending"
+        },
+        {
+          "scene_id": "story_003_p4",
+          "asset_key": "story_003_speeding_up",
+          "file_path": "assets/images/stories/story_003_speeding_up.webp",
+          "title": "زيادة السرعة والمفاجأة",
+          "status": "pending"
+        },
+        {
+          "scene_id": "story_003_p5",
+          "asset_key": "story_003_neighborhood_chase",
+          "file_path": "assets/images/stories/story_003_neighborhood_chase.webp",
+          "title": "سباق مرح في الحارة",
+          "status": "pending"
+        },
+        {
+          "scene_id": "story_003_p6",
+          "asset_key": "story_003_salim_plan",
+          "file_path": "assets/images/stories/story_003_salim_plan.webp",
+          "title": "خطة سليم الذكية",
+          "status": "pending"
+        },
+        {
+          "scene_id": "story_003_p7",
+          "asset_key": "story_003_gentle_stop",
+          "file_path": "assets/images/stories/story_003_gentle_stop.webp",
+          "title": "توقف الاختراع بسلام",
+          "status": "pending"
+        },
+        {
+          "scene_id": "story_003_p8",
+          "asset_key": "story_003_fixing_brake",
+          "file_path": "assets/images/stories/story_003_fixing_brake.webp",
+          "title": "إضافة فرامل الأمان",
+          "status": "pending"
+        },
+        {
+          "scene_id": "story_003_p9",
+          "asset_key": "story_003_celebration",
+          "file_path": "assets/images/stories/story_003_celebration.webp",
+          "title": "نجاح الاختراع ونظافة الحارة",
+          "status": "pending"
+        }
+      ]
+    },
+    "story_013": {
+      "title": "القارب الذي اتبع القمر",
+      "cover": {
+        "asset_key": "cover_story_013",
+        "file_path": "assets/images/stories/cover_story_013.webp",
+        "status": "ready"
+      },
+      "scenes": [
+        {
+          "scene_id": "story_013_p1",
+          "asset_key": "story_013_sunset_river",
+          "file_path": "assets/images/stories/story_013_sunset_river.webp",
+          "title": "الاستعداد على ضفاف النهر",
+          "status": "pending"
+        },
+        {
+          "scene_id": "story_013_p2",
+          "asset_key": "story_013_crescent_appears",
+          "file_path": "assets/images/stories/story_013_crescent_appears.webp",
+          "title": "طلوع الهلال الفضي",
+          "status": "pending"
+        },
+        {
+          "scene_id": "story_013_p3",
+          "asset_key": "story_013_silver_path",
+          "file_path": "assets/images/stories/story_013_silver_path.webp",
+          "title": "الإبحار في طريق النور",
+          "status": "pending"
+        },
+        {
+          "scene_id": "story_013_p4",
+          "asset_key": "story_013_glowing_fish",
+          "file_path": "assets/images/stories/story_013_glowing_fish.webp",
+          "title": "أسماك النهر الودودة",
+          "status": "pending"
+        },
+        {
+          "scene_id": "story_013_p5",
+          "asset_key": "story_013_reed_island",
+          "file_path": "assets/images/stories/story_013_reed_island.webp",
+          "title": "جزيرة القصب الهادئة",
+          "status": "pending"
+        },
+        {
+          "scene_id": "story_013_p6",
+          "asset_key": "story_013_river_fork",
+          "file_path": "assets/images/stories/story_013_river_fork.webp",
+          "title": "الاختيار بين فرعي النهر",
+          "status": "pending"
+        },
+        {
+          "scene_id": "story_013_p7",
+          "asset_key": "story_013_lily_lagoon",
+          "file_path": "assets/images/stories/story_013_lily_lagoon.webp",
+          "title": "بحيرة زنابق الماء المتفتحة",
+          "status": "pending"
+        },
+        {
+          "scene_id": "story_013_p8",
+          "asset_key": "story_013_gentle_return",
+          "file_path": "assets/images/stories/story_013_gentle_return.webp",
+          "title": "رحلة العودة الآمنة",
+          "status": "pending"
+        },
+        {
+          "scene_id": "story_013_p9",
+          "asset_key": "story_013_peaceful_sleep",
+          "file_path": "assets/images/stories/story_013_peaceful_sleep.webp",
+          "title": "نوم هادئ وحلم جميل",
+          "status": "pending"
+        }
+      ]
+    },
+    "story_015": {
+      "title": "النحلة التي نسيت الطريق",
+      "cover": {
+        "asset_key": "cover_story_015",
+        "file_path": "assets/images/stories/cover_story_015.webp",
+        "status": "ready"
+      },
+      "scenes": [
+        {
+          "scene_id": "story_015_p1",
+          "asset_key": "story_015_morning_garden",
+          "file_path": "assets/images/stories/story_015_morning_garden.webp",
+          "title": "زوزو في حديقة الصباح",
+          "status": "pending"
+        },
+        {
+          "scene_id": "story_015_p2",
+          "asset_key": "story_015_blue_butterfly",
+          "file_path": "assets/images/stories/story_015_blue_butterfly.webp",
+          "title": "اللعب مع الفراشة الزرقاء",
+          "status": "pending"
+        },
+        {
+          "scene_id": "story_015_p3",
+          "asset_key": "story_015_lost_look",
+          "file_path": "assets/images/stories/story_015_lost_look.webp",
+          "title": "أين طريق الخلية؟",
+          "status": "pending"
+        },
+        {
+          "scene_id": "story_015_p4",
+          "asset_key": "story_015_sniffing_scent",
+          "file_path": "assets/images/stories/story_015_sniffing_scent.webp",
+          "title": "اتباع رائحة النعناع",
+          "status": "pending"
+        },
+        {
+          "scene_id": "story_015_p5",
+          "asset_key": "story_015_lemon_tree",
+          "file_path": "assets/images/stories/story_015_lemon_tree.webp",
+          "title": "التعرف على شجرة الليمون",
+          "status": "pending"
+        },
+        {
+          "scene_id": "story_015_p6",
+          "asset_key": "story_015_beehive_seen",
+          "file_path": "assets/images/stories/story_015_beehive_seen.webp",
+          "title": "رؤية الخلية الذهبية",
+          "status": "pending"
+        },
+        {
+          "scene_id": "story_015_p7",
+          "asset_key": "story_015_safe_home",
+          "file_path": "assets/images/stories/story_015_safe_home.webp",
+          "title": "الوصول بسلام ومشاركة العسل",
+          "status": "pending"
+        }
+      ]
+    },
+    "story_025_egy": {
+      "title": "باب آخر الممر",
+      "cover": {
+        "asset_key": "cover_story_025",
+        "file_path": "assets/images/stories/cover_story_025.webp",
+        "status": "ready"
+      },
+      "scenes": [
+        {
+          "scene_id": "story_025_p1",
+          "asset_key": "story_025_hallway_exploration",
+          "file_path": "assets/images/stories/story_025_hallway_exploration.webp",
+          "title": "استكشاف الممر القديم",
+          "status": "pending"
+        },
+        {
+          "scene_id": "story_025_p2",
+          "asset_key": "story_025_brass_key",
+          "file_path": "assets/images/stories/story_025_brass_key.webp",
+          "title": "العثور على المفتاح في الدرج",
+          "status": "pending"
+        },
+        {
+          "scene_id": "story_025_p3",
+          "asset_key": "story_025_turning_key",
+          "file_path": "assets/images/stories/story_025_turning_key.webp",
+          "title": "فتح القفل العتيق",
+          "status": "pending"
+        },
+        {
+          "scene_id": "story_025_p4",
+          "asset_key": "story_025_door_opens",
+          "file_path": "assets/images/stories/story_025_door_opens.webp",
+          "title": "انبعاث الضوء والمفاجأة",
+          "status": "pending"
+        },
+        {
+          "scene_id": "story_025_p5",
+          "asset_key": "story_025_art_studio",
+          "file_path": "assets/images/stories/story_025_art_studio.webp",
+          "title": "اكتشاف مرسم الجد",
+          "status": "pending"
+        },
+        {
+          "scene_id": "story_025_p6",
+          "asset_key": "story_025_wooden_toys",
+          "file_path": "assets/images/stories/story_025_wooden_toys.webp",
+          "title": "صندوق الألعاب الخشبية",
+          "status": "pending"
+        },
+        {
+          "scene_id": "story_025_p7",
+          "asset_key": "story_025_sketchbook",
+          "file_path": "assets/images/stories/story_025_sketchbook.webp",
+          "title": "قراءة دفتر الرسومات",
+          "status": "pending"
+        },
+        {
+          "scene_id": "story_025_p8",
+          "asset_key": "story_025_teta_arrives",
+          "file_path": "assets/images/stories/story_025_teta_arrives.webp",
+          "title": "انضمام الكبار ومشاركة الذكريات",
+          "status": "pending"
+        },
+        {
+          "scene_id": "story_025_p9",
+          "asset_key": "story_025_new_project",
+          "file_path": "assets/images/stories/story_025_new_project.webp",
+          "title": "بداية إبداع جديد",
+          "status": "pending"
+        },
+        {
+          "scene_id": "story_025_p10",
+          "asset_key": "story_025_room_of_wonders",
+          "file_path": "assets/images/stories/story_025_room_of_wonders.webp",
+          "title": "الغرفة التي لن تغلق بعد اليوم",
+          "status": "pending"
+        }
+      ]
+    },
+    "story_025_msa": {
+      "title": "الباب في نهاية الممر",
+      "cover": {
+        "asset_key": "cover_story_025",
+        "file_path": "assets/images/stories/cover_story_025.webp",
+        "status": "ready"
+      },
+      "scenes": [
+        {
+          "scene_id": "story_025_p1",
+          "asset_key": "story_025_hallway_exploration",
+          "file_path": "assets/images/stories/story_025_hallway_exploration.webp",
+          "title": "استكشاف الممر القديم",
+          "status": "pending"
+        },
+        {
+          "scene_id": "story_025_p2",
+          "asset_key": "story_025_brass_key",
+          "file_path": "assets/images/stories/story_025_brass_key.webp",
+          "title": "العثور على المفتاح في الدرج",
+          "status": "pending"
+        },
+        {
+          "scene_id": "story_025_p3",
+          "asset_key": "story_025_turning_key",
+          "file_path": "assets/images/stories/story_025_turning_key.webp",
+          "title": "فتح القفل العتيق",
+          "status": "pending"
+        },
+        {
+          "scene_id": "story_025_p4",
+          "asset_key": "story_025_door_opens",
+          "file_path": "assets/images/stories/story_025_door_opens.webp",
+          "title": "انبعاث الضوء والمفاجأة",
+          "status": "pending"
+        },
+        {
+          "scene_id": "story_025_p5",
+          "asset_key": "story_025_art_studio",
+          "file_path": "assets/images/stories/story_025_art_studio.webp",
+          "title": "اكتشاف مرسم الجد",
+          "status": "pending"
+        },
+        {
+          "scene_id": "story_025_p6",
+          "asset_key": "story_025_wooden_toys",
+          "file_path": "assets/images/stories/story_025_wooden_toys.webp",
+          "title": "صندوق الألعاب الخشبية",
+          "status": "pending"
+        },
+        {
+          "scene_id": "story_025_p7",
+          "asset_key": "story_025_sketchbook",
+          "file_path": "assets/images/stories/story_025_sketchbook.webp",
+          "title": "قراءة دفتر الرسومات",
+          "status": "pending"
+        },
+        {
+          "scene_id": "story_025_p8",
+          "asset_key": "story_025_teta_arrives",
+          "file_path": "assets/images/stories/story_025_teta_arrives.webp",
+          "title": "انضمام الكبار ومشاركة الذكريات",
+          "status": "pending"
+        },
+        {
+          "scene_id": "story_025_p9",
+          "asset_key": "story_025_new_project",
+          "file_path": "assets/images/stories/story_025_new_project.webp",
+          "title": "بداية إبداع جديد",
+          "status": "pending"
+        },
+        {
+          "scene_id": "story_025_p10",
+          "asset_key": "story_025_room_of_wonders",
+          "file_path": "assets/images/stories/story_025_room_of_wonders.webp",
+          "title": "الغرفة التي لن تغلق بعد اليوم",
+          "status": "pending"
+        }
+      ]
+    },
+    "story_029_egy": {
+      "title": "يوم اختفت الكهرباء",
+      "cover": {
+        "asset_key": "cover_story_029",
+        "file_path": "assets/images/stories/cover_story_029.webp",
+        "status": "ready"
+      },
+      "scenes": [
+        {
+          "scene_id": "story_029_p1",
+          "asset_key": "story_029_lights_out",
+          "file_path": "assets/images/stories/story_029_lights_out.webp",
+          "title": "انقطاع الأنوار المفاجئ",
+          "status": "pending"
+        },
+        {
+          "scene_id": "story_029_p2",
+          "asset_key": "story_029_lantern_lit",
+          "file_path": "assets/images/stories/story_029_lantern_lit.webp",
+          "title": "إشعال الفانوس الدافئ",
+          "status": "pending"
+        },
+        {
+          "scene_id": "story_029_p3",
+          "asset_key": "story_029_shadow_puppets",
+          "file_path": "assets/images/stories/story_029_shadow_puppets.webp",
+          "title": "مسرح ظلال الأيدي الممتع",
+          "status": "pending"
+        },
+        {
+          "scene_id": "story_029_p4",
+          "asset_key": "story_029_story_circle",
+          "file_path": "assets/images/stories/story_029_story_circle.webp",
+          "title": "دائرة الحكايات والشاى",
+          "status": "pending"
+        },
+        {
+          "scene_id": "story_029_p5",
+          "asset_key": "story_029_rooftop_stairs",
+          "file_path": "assets/images/stories/story_029_rooftop_stairs.webp",
+          "title": "الصعود إلى السطح",
+          "status": "pending"
+        },
+        {
+          "scene_id": "story_029_p6",
+          "asset_key": "story_029_starry_sky",
+          "file_path": "assets/images/stories/story_029_starry_sky.webp",
+          "title": "سماء النجوم المذهلة",
+          "status": "pending"
+        },
+        {
+          "scene_id": "story_029_p7",
+          "asset_key": "story_029_neighborhood_singing",
+          "file_path": "assets/images/stories/story_029_neighborhood_singing.webp",
+          "title": "أغاني الجيران والمحبة",
+          "status": "pending"
+        },
+        {
+          "scene_id": "story_029_p8",
+          "asset_key": "story_029_lights_return",
+          "file_path": "assets/images/stories/story_029_lights_return.webp",
+          "title": "عودة الكهرباء بهدوء",
+          "status": "pending"
+        },
+        {
+          "scene_id": "story_029_p9",
+          "asset_key": "story_029_peaceful_night",
+          "file_path": "assets/images/stories/story_029_peaceful_night.webp",
+          "title": "ختام ليلة لا تُنسى",
+          "status": "pending"
+        }
+      ]
+    },
+    "story_029_msa": {
+      "title": "يوم انقطعت الكهرباء",
+      "cover": {
+        "asset_key": "cover_story_029",
+        "file_path": "assets/images/stories/cover_story_029.webp",
+        "status": "ready"
+      },
+      "scenes": [
+        {
+          "scene_id": "story_029_p1",
+          "asset_key": "story_029_lights_out",
+          "file_path": "assets/images/stories/story_029_lights_out.webp",
+          "title": "انقطاع الأنوار المفاجئ",
+          "status": "pending"
+        },
+        {
+          "scene_id": "story_029_p2",
+          "asset_key": "story_029_lantern_lit",
+          "file_path": "assets/images/stories/story_029_lantern_lit.webp",
+          "title": "إشعال الفانوس الدافئ",
+          "status": "pending"
+        },
+        {
+          "scene_id": "story_029_p3",
+          "asset_key": "story_029_shadow_puppets",
+          "file_path": "assets/images/stories/story_029_shadow_puppets.webp",
+          "title": "مسرح ظلال الأيدي الممتع",
+          "status": "pending"
+        },
+        {
+          "scene_id": "story_029_p4",
+          "asset_key": "story_029_story_circle",
+          "file_path": "assets/images/stories/story_029_story_circle.webp",
+          "title": "دائرة الحكايات والشاى",
+          "status": "pending"
+        },
+        {
+          "scene_id": "story_029_p5",
+          "asset_key": "story_029_rooftop_stairs",
+          "file_path": "assets/images/stories/story_029_rooftop_stairs.webp",
+          "title": "الصعود إلى السطح",
+          "status": "pending"
+        },
+        {
+          "scene_id": "story_029_p6",
+          "asset_key": "story_029_starry_sky",
+          "file_path": "assets/images/stories/story_029_starry_sky.webp",
+          "title": "سماء النجوم المذهلة",
+          "status": "pending"
+        },
+        {
+          "scene_id": "story_029_p7",
+          "asset_key": "story_029_neighborhood_singing",
+          "file_path": "assets/images/stories/story_029_neighborhood_singing.webp",
+          "title": "أغاني الجيران والمحبة",
+          "status": "pending"
+        },
+        {
+          "scene_id": "story_029_p8",
+          "asset_key": "story_029_lights_return",
+          "file_path": "assets/images/stories/story_029_lights_return.webp",
+          "title": "عودة الكهرباء بهدوء",
+          "status": "pending"
+        },
+        {
+          "scene_id": "story_029_p9",
+          "asset_key": "story_029_peaceful_night",
+          "file_path": "assets/images/stories/story_029_peaceful_night.webp",
+          "title": "ختام ليلة لا تُنسى",
+          "status": "pending"
+        }
+      ]
+    }
+  }
+}

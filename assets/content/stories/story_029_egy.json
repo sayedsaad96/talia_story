@@ -1,0 +1,140 @@
+{
+  "id": "story_029_egy",
+  "slug": "yom_ikhtafat_al_kahraba_egy",
+  "title": "يوم اختفت الكهرباء",
+  "series": "hakayat_teta_nawal",
+  "language_mode": "egyptian_arabic",
+  "age_band": "6_7",
+  "estimated_minutes": 7,
+  "cover_asset": "cover_story_029",
+  "story_group_id": "group_029",
+  "description": "عندما تنقطع الكهرباء في الحارة فجأة، يتحول الظلام إلى مغامرة دافئة بفضل فوانيس تيتا نوال ومسرح ظلال الأيدي وحكايات النجوم فوق سطح البيت.",
+  "characters": ["laila", "salim", "teta_nawal", "yousef", "ammo_fawzy", "felfel"],
+  "themes": ["family", "imagination", "coziness", "community", "stargazing"],
+  "end_question": "لو الكهرباء قطعت عندكم في البيت، إيه أكتر لعبة تحب تلعبها مع عيلتك في ضوء الفانوس؟",
+  "activity": {
+    "type": "shadow_play",
+    "prompt": "قرب إيدك من كشاف الموبايل واعمل شكل أرنب أو طائر يطير على الحيطة!"
+  },
+  "premium": false,
+  "version": 2,
+  "pages": [
+    {
+      "id": "story_029_p1",
+      "image_asset": "story_029_lights_out",
+      "layout": "full_illustration_text",
+      "scene_title": "انقطاع الأنوار المفاجئ",
+      "image_prompt": "Warm, colorful, soft storybook illustration for children ages 4-8. The sudden moment the lights go out in the living room: gentle blue twilight fills the room from the window, silhouettes of Laila and Salim pausing in their play, looking with wide curious eyes rather than fear. Felfel the cat's green eyes glow playfully in soft darkness.",
+      "alt_text": "الأنوار تنطفئ في صالة البيت وفلفل تلمع عيناه الخضراوان بفضول وليلى وسليم يبتسمان بتعجب",
+      "mood_hint": "مفاجأة لطيفة وهدوء مسائي غريب",
+      "parent_cue": {
+        "text": "🎭 اعمل صوت انطفاء النور المفاجئ: طَـكْ.. هسسس.. النور قطع!"
+      },
+      "text": "كانت ليلى وسليم ويوسف الصغير قاعدين في صالة بيت تيتا نوال بيلعبوا لعبة تركيب المكعبات، والتلفزيون شغال بصوت واطي ومروحة السقف بتلف بنعومة.\n\nوفجأة.. «طَـكْ!».. انطفت أنوار البيت والشارع كله في نفس اللحظة! سكت صوت المروحة، وسادت في الصالة ضلمة كحلية هادية دخلت من الشباك نور السما الزرقا وضوء القمر الخفيف.\n\nما حدش خاف خالص، بالعكس، ضحك يوسف بصوت عالي، وبرقت عيون فلفل الخضرا من تحت الترابيزة زي نقطتين زمرد بتلمع في الضلمة، وقالت ليلى بابتسامة: «يا خبر.. الحارة كلها دخلت في وقت الهدوء التام!»"
+    },
+    {
+      "id": "story_029_p2",
+      "image_asset": "story_029_lantern_lit",
+      "layout": "top_illustration_bottom_text",
+      "scene_title": "إشعال الفانوس الدافئ",
+      "image_prompt": "Warm, colorful, soft storybook illustration for children ages 4-8. Teta Nawal lighting a traditional brass lantern with a warm safe amber flame. The cozy golden glow instantly illuminates her smiling face and casts warm dancing light across living room rugs and children's smiling faces.",
+      "alt_text": "تيتا نوال تشعل فانوسًا نحاسيًا بلهب ذهبي دافئ والنور يضيء وجوه الأطفال السعيدة",
+      "mood_hint": "دفء وأمان واحتواء أسري",
+      "parent_cue": {
+        "text": "✨ انظر إلى نور الفانوس الذهبي كيف جعل الغرفة دافئة وجميلة!"
+      },
+      "text": "ما عدتش ثواني إلا وكانت تيتا نوال ماشية بخطوات هادية في الممر، وشايلة في إيدها فانوس نحاسي قديم ليه زجاج عسلي جميل.\n\nأشعلت تيتا نوال الفانوس، فانطلق منه نور دهبي دافي وناعم انتشر في كل ركن من أركان الأوضة، ورسم ظلال هادية بترقص برقة على السجاجيد والحيطان.\n\nقعدت تيتا نوال وسط الأطفال وقالت بصوتها الحنون: «زمان لما كنا صغيرين، كانت أحلى أوقاتنا لما الكهرباء تقطع.. لأننا كنا بنسيب كل الشاشات ونقعد نسمع ونشوف بعض بجد!»"
+    },
+    {
+      "id": "story_029_p3",
+      "image_asset": "story_029_shadow_puppets",
+      "layout": "full_illustration_text",
+      "scene_title": "مسرح ظلال الأيدي الممتع",
+      "image_prompt": "Warm, colorful, soft storybook illustration for children ages 4-8. Close-up of Salim's hands shaped into an eagle silhouette against the illuminated wall, while Laila's hands make a hopping rabbit with long ears. Children laugh as shadows interact on wall. Warm amber lantern light creating soft silhouettes.",
+      "alt_text": "ظلال يد سليم تشكل صقرًا طائرًا وظلال يد ليلى تشكل أرنبًا يقفز على الحائط تحت ضوء الفانوس",
+      "mood_hint": "خيال ولعب ومرح بريء",
+      "parent_cue": {
+        "text": "😄 جرب تحرك صوابعك وتعمل شكل أرنب بودان طويلة على الحيطة!"
+      },
+      "text": "قرب سليم إيديه الاتنين من نور الفانوس، وشبك صوابعه بمهارة.. وظهر على الحيطة البيضا ظل ضخم لطائر جميل فارد جناحاته وبيطير مع حركة الهوا!\n\nجريت ليلى وحطت إيدها التانية وعملت شكل أرنب بودان طويلة بتهتز، وبدأت تحرك شفايف الأرنب كأنه بيتكلم مع الصقر ويقول له: «مساء الخير يا صقر يا طاير.. بتدور على جزر ولا بتدور على حكاية؟»\n\nانفجر يوسف في الضحك وهو بيحاول يقلدهم بكفوفه الصغيرة، وفلفل قاعد جنبهم بيبص على الظل اللي بيتحرك على الحيطة وبيحاول يمسكه بمخلبه الأبيض بلطافة شديدة!"
+    },
+    {
+      "id": "story_029_p4",
+      "image_asset": "story_029_story_circle",
+      "layout": "text_over_image",
+      "scene_title": "دائرة الحكايات والشاي بالنعناع",
+      "image_prompt": "Warm, colorful, soft storybook illustration for children ages 4-8. Teta Nawal seated on a floor cushion surrounded by Laila, Salim, and Yousef, wrapped in cozy light blankets. She gestures with open hands telling an enchanting folktale. Steaming cups of mint tea on a brass tray reflect lantern light.",
+      "alt_text": "تيتا نوال تحكي قصة ممتعة للأطفال الملفوفين بأغطية دافئة وصينية الشاي بالنعناع تتصاعد منها الأبخرة",
+      "mood_hint": "انسجام وأصالة وحكايات زمان",
+      "parent_cue": {
+        "text": "🎭 اقرأ بنبرة راوية حكايات قديمة: كان يا ما كان.. في سالف العصر والأوان..."
+      },
+      "text": "جابت تيتا نوال بطانية خفيفة لفت بيها كتاف يوسف، وحطت قدامهم صينية شاي بنعناع طازة وبسكوت قرفة مقرمش.\n\nوبدأت تحكيلهم حكاية قديمة عن بحار صغير كان بيسافر بين الجزر ويهتدي بالنجوم ورياح البحر، وكان صوتها الهادي بينساب في الصالة زي الموسيقى الدافية.\n\nكان الكل بيسمع بتركيز كامل وخيالهم سرحان في تفاصيل المغامرة، ونسيوا تمامًا إن الكهرباء قاطعة أو إن التلفزيون مقفول!"
+    },
+    {
+      "id": "story_029_p5",
+      "image_asset": "story_029_rooftop_stairs",
+      "layout": "top_illustration_bottom_text",
+      "scene_title": "الصعود إلى سطح البيت",
+      "image_prompt": "Warm, colorful, soft storybook illustration for children ages 4-8. Salim leading Laila and Ammo Fawzy up the tiled wooden rooftop stairs, holding a small brass lantern. The night breeze gently ruffles their hair as they step out under an immense starry night sky.",
+      "alt_text": "سليم يحمل فانوسًا ويصعد مع ليلى وعم فوزي درجات السلم الخشبي نحو سطح البيت المفتوح على النجوم",
+      "mood_hint": "انفتاح وفضول وشوق لرؤية السماء",
+      "parent_cue": {
+        "text": "🤔 ماذا تتوقع؟ تفتكر السما شكلها هيكون عامل إزاي لما كل أنوار المدينة تكون مطفية؟"
+      },
+      "text": "خبط عم فوزي على الباب ونادى بابتسامة: «يا أهل البيت.. تعالوا اطلعوا السطوح اتفرجوا على منظر ما بيتعوضش!»\n\nأخد سليم الفانوس وطلعوا ورا عم فوزي على درجات السلم الخشبي اللي بتودي لسطح البيت. مع كل خطوة، كان نسيم الليل البارد المنعش بيزيد، وريحة الياسمين اللي طالعة من شجر الحارة بتملى الهوا.\n\nفتح عم فوزي باب السطح الخشبي.. وخرجوا كلهم في المساحة المفتوحة الواسعة."
+    },
+    {
+      "id": "story_029_p6",
+      "image_asset": "story_029_starry_sky",
+      "layout": "full_illustration_text",
+      "scene_title": "سماء النجوم المذهلة",
+      "image_prompt": "Warm, colorful, soft storybook illustration for children ages 4-8. Breathtaking wide shot on the rooftop: with city lights off, the Milky Way and constellations glow vividly across a deep violet-blue sky. Laila points excitedly toward a shooting star, while Salim and Ammo Fawzy look up in wonder.",
+      "alt_text": "مشهد مذهل لسماء الليل المليئة بآلاف النجوم البراقة ومجرة درب التبانة والأطفال يتأملونها بانبهار",
+      "mood_hint": "انبهار كوني وروعة وجمال السماء",
+      "parent_cue": {
+        "text": "✨ ارفع عينيك للسقف وتخيل ملايين النجوم بتلمع في سماء الليل الصافية!"
+      },
+      "text": "أول ما بصوا للسما، حبسوا أنفاسهم من كتر الجمال والروعة! عشان كل أنوار الشوارع واليفط الإعلانية كانت مطفية، ظهرت السما الحقيقية بكل بهائها وسحرها!\n\nكانت ملايين النجوم بتلمع وتتلألأ زي فصوص الماس مرشوشة على قماش قطيفة أزرق غامق، وشريط مجرة درب التبانة باين بلونه الفضي المضيء بوضوح تام.\n\nشاورت ليلى بإصبعها وقالت بدهشة: «شفت يا سليم! نجمة ساطعة هناك اهي.. ونجمة تانية بتتحرك بسرعة زي الشهاب!»\n\nشرح لهم عم فوزي أماكن مجموعات النجوم: «دي مجموعة الدب الأكبر.. وده نجم الشمال اللي كان بيهتدي بيه أجدادنا زمان»."
+    },
+    {
+      "id": "story_029_p7",
+      "image_asset": "story_029_neighborhood_singing",
+      "layout": "top_illustration_bottom_text",
+      "scene_title": "أغاني الجيران والمحبة",
+      "image_prompt": "Warm, colorful, soft storybook illustration for children ages 4-8. Looking down from the rooftop into the cozy alley below: neighbors sit on front stoops with candle lanterns, sharing watermelon, singing traditional folk songs, and laughing together in harmony under starry night. Warm community safety.",
+      "alt_text": "أهل الحارة يجلسون على عتبات البيوت حول الفوانيس ويتبادلون أطباق البطيخ ويغنون معًا بسعادة",
+      "mood_hint": "ألفة ومحبة ومشاعر مجتمعية فياضة",
+      "parent_cue": {
+        "text": "😄 اسأل طفلك: شايف الناس مبسوطة إزاي وهي قاعدة مع بعض من غير موبايلات؟"
+      },
+      "text": "بصوا من فوق سور السطح على الشارع تحت، لقوا مشهد من أجمل المشاهد الإنسانية اللي ممكن تتشاف:\n\nكان أهل الحارة كلهم نازلين وقاعدين على دكات الخشب وعتبات البيوت، وكل بيت مطلع فوانيسه وشموعه، وعم رمضان موزع أطباق بطيخ ساقع وجبنة بيضا، والشباب بيدقوا برقة على الطبلة وبيغنوا أغاني فلكلورية مصرية قديمة.\n\nكانت الحارة كلها عيلة واحدة كبيرة، الضحكة طالعة من القلوب والكل بيطمن على التاني وبيتونس بيه في ليلة صيفية مفيش أجمل منها."
+    },
+    {
+      "id": "story_029_p8",
+      "image_asset": "story_029_lights_return",
+      "layout": "text_over_image",
+      "scene_title": "عودة الكهرباء بهدوء وامتنان",
+      "image_prompt": "Warm, colorful, soft storybook illustration for children ages 4-8. The streetlamps and window lights softly blink back on across neighborhood. The children on rooftop look at each other with happy smiles, realizing how special their night without screens was. Ammo Fawzy gently blows out lantern.",
+      "alt_text": "الأنوار تعود لتضيء الحارة بنعومة والأطفال يبتسمون لبعضهم بفرح بعد هذه الليلة الساحرة",
+      "mood_hint": "امتنان ورضا وذكريات محفورة في القلب",
+      "parent_cue": {
+        "text": "🎭 انفخ بالراحة كأنك بتطفي شمعة الفانوس: هُـــوووف!"
+      },
+      "text": "وفجأة، بعد ساعتين من السحر والمتعة، نورت فوانيس الشارع وعادت أنوار البيوت تضيء بلطف.\n\nصقف الناس في الحارة بفرحة، وبصت ليلى لسليم وقالت: «مع إن النور رجع، بس أنا حبيت الظلمة دي أوي يا سليم.. خلتنا نشوف حاجات ما بنشوفهاش كل يوم!»\n\nطفا عم فوزي الفانوس بنفخة ناعمة وقال: «النور الحقيقي يا ليلى هو النور اللي جوانا.. نور اللمة الطيبة والقلوب اللي بتحب بعضها»."
+    },
+    {
+      "id": "story_029_p9",
+      "image_asset": "story_029_peaceful_night",
+      "layout": "top_illustration_bottom_text",
+      "scene_title": "ختام ليلة لا تُنسى ونوم هادئ",
+      "image_prompt": "Warm, colorful, soft storybook illustration for children ages 4-8. Laila and Salim tucked into bed in quiet room, a nightlight shaped like a star glowing on bedside table. Laila holds her notebook where she sketched the shadow rabbit and shooting star. Soft peaceful bedtime atmosphere.",
+      "alt_text": "ليلى وسليم نائمان في فراشهما الدافئ وعلى الكومودينو أباجورة صغيرة على شكل نجمة ودفتر الرسومات مفتوح",
+      "mood_hint": "سلام داخلي ونوم عميق وسعادة تامة",
+      "parent_cue": {
+        "text": "🎭 اختم الحكاية بهمسة هادية وبوسة حنينة على جبين طفلك: تصبح على خير يا نجمي الجميل"
+      },
+      "text": "نزلوا لبيوتهم ونامت ليلى في سريرها وهي حاضنة دفترها اللي رسمت فيه خريطة النجوم وظل الأرنب الصغير، وجنبها أباجورة صغيرة على شكل نجمة بتنور بنور خافت.\n\nوفلفل نام عند طرف السرير وهو مطلع صوت خرخرة هادية ومبسوطة.\n\nأغمضت ليلى عينيها بابتسامة دافية، وهي متأكدة إن أحلى حكايات العمر هي اللي بنعيشها مع حبايبنا.. حتى لو انطفت كل أنوار الدنيا!"
+    }
+  ]
+}

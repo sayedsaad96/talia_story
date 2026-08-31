@@ -1,0 +1,17 @@
+{
+  "id": "story_011",
+  "slug": "sirr_alnour_ali_biyitfi_wa_yishtaghal",
+  "title": "سر النور اللي بيطفي ويشتغل",
+  "series": "nadi_almustakshifin",
+  "language_mode": "egyptian_arabic",
+  "age_band": "6_7",
+  "estimated_minutes": 7,
+  "cover_asset": "cover_story_011",
+  "description": "الأطفال يحققون في ضوء متقطع ويكتشفون انعكاسًا وحركة ستارة لا شبحًا.",
+  "characters": ["laila", "salim"],
+  "themes": ["curiosity"],
+  "end_question": "تفتكروا كانوا هيلاقوا شبح فعلاً؟",
+  "premium": false,
+  "version": 1,
+  "pages": []
+}

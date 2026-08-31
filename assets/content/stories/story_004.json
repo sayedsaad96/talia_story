@@ -1,0 +1,17 @@
+{
+  "id": "story_004",
+  "slug": "meen_akal_alkahka",
+  "title": "مين أكل الكحكة؟",
+  "series": "felfel_wa_masayebih",
+  "language_mode": "egyptian_arabic",
+  "age_band": "4_5",
+  "estimated_minutes": 4,
+  "cover_asset": "cover_story_004",
+  "description": "لغز كوميدي في البيت، وكل الأدلة تشير لفلفل… أو يمكن لأ؟",
+  "characters": ["felfel"],
+  "themes": ["humor"],
+  "end_question": "تفتكروا مين أكل الكحكة في الآخر؟",
+  "premium": false,
+  "version": 1,
+  "pages": []
+}

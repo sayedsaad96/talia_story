@@ -1,0 +1,139 @@
+{
+  "id": "story_013",
+  "slug": "al_qareb_allathy_ittabaa_al_qamar",
+  "title": "القارب الذي اتبع القمر",
+  "series": "hakayat_teta_nawal",
+  "language_mode": "msa_simplified",
+  "age_band": "6_7",
+  "estimated_minutes": 7,
+  "cover_asset": "cover_story_013",
+  "description": "يوسف يبحر بقاربه الخشبي الصغير على صفحة النهر الهادئ مسترشدًا بضوء الهلال الفضي، ليكتشف واحة زنابق الماء الساحرة ويتعلم كيف يثق بالطبيعة ويجد طريقه دائمًا بأمان.",
+  "characters": ["yousef", "teta_nawal"],
+  "themes": ["nature", "tranquility", "curiosity", "bedtime", "guidance"],
+  "end_question": "لو كنت في قارب يوسف الصغير تحت ضوء القمر، ما هو الشيء الذي تحب أن تراه في النهر؟",
+  "activity": {
+    "type": "imagination_prompt",
+    "prompt": "أغمض عينيك وتخيل صوت مياه النهر الهادئة وهي تلامس القارب: شششش.. شششش."
+  },
+  "premium": false,
+  "version": 2,
+  "pages": [
+    {
+      "id": "story_013_p1",
+      "image_asset": "story_013_sunset_river",
+      "layout": "full_illustration_text",
+      "scene_title": "الاستعداد على ضفاف النهر",
+      "image_prompt": "Warm, colorful, soft storybook illustration for children ages 4-8. Wide atmospheric shot of a tranquil riverbank at dusk. Ancient palm trees silhouette against an orange and violet sky. Yousef (6yo, sky-blue tunic) stands near his grandfather's wooden boat moored by the reeds, holding a small polished wooden paddle. The first evening stars begin to twinkle.",
+      "alt_text": "يوسف يقف بجوار قارب خشبي صغير على شاطئ النهر عند الغروب والسماء تتلون بالبرتقالي والبنفسجي",
+      "mood_hint": "سكينة مسائية وهدوء شاعري",
+      "parent_cue": {
+        "text": "🎭 اقرأ بنبرة هادئة وناعمة تبعث على الاسترخاء والسكينة"
+      },
+      "text": "عِنْدَمَا بَدَأَتِ الشَّمْسُ تَغْرُبُ وَرَاءَ بُسْتَانِ النَّخِيلِ الْبَعِيدِ، تَلَوَّنَتِ السَّمَاءُ بِأَلْوَانِ الْوَرْدِ وَالْبَنَفْسَجِ الدَّافِئَةِ. كَانَ النَّهْرُ هَادِئًا وَصَافِيًا كَمِرْآةٍ فِضِّيَّةٍ كَبِيرَةٍ تَعْكِسُ صُوَرَ الْغُيُومِ الرَّقِيقَةِ.\n\nوَقَفَ يُوسُفُ الصَّغِيرُ، بِثَوْبِهِ السَّمَاوِيِّ الْبَسِيطِ وَعَيْنَيْهِ الدَّاكِنَتَيْنِ الْمَلِيئَتَيْنِ بِالشَّغَفِ، عَلَى رَصِيفِ الْقَرْيَةِ الْخَشَبِيِّ. كَانَ قَارِبُ جَدِّهِ الصَّغِيرُ يَرْسُو بِهُدُوءٍ بَيْنَ أَعْوَادِ الْقَصَبِ الْخَضْرَاءِ، يَتَمَايَلُ بِلُطْفٍ مَعَ حَرَكَةِ الْمَوْجِ الْخَفِيفِ.\n\nأَمْسَكَ يُوسُفُ بِمِجْذَافٍ خَشَبِيٍّ صَغِيرٍ أَمْلَسَ، وَتَنَفَّسَ نَسِيمَ الْمَسَاءِ الْعَلِيلَ، وَهُوَ يَنْتَظِرُ مَوْعِدَ رِحْلَتِهِ السِّحْرِيَّةِ الَّتِي حَدَّثَتْهُ عَنْهَا تِيتَا نَوَال فِي حِكَايَاتِهَا الْجَمِيلَةِ."
+    },
+    {
+      "id": "story_013_p2",
+      "image_asset": "story_013_crescent_appears",
+      "layout": "top_illustration_bottom_text",
+      "scene_title": "طلوع الهلال الفضي",
+      "image_prompt": "Warm, colorful, soft storybook illustration for children ages 4-8. The glowing crescent moon rises above the distant palm groves, casting a shimmering silver pathway across the calm water. Yousef sits inside the boat holding the oars, his face illuminated by soft moonbeams. A gentle white heron stands peacefully among water lilies.",
+      "alt_text": "الهلال الفضي يسطع في السماء ويلقي شعاعًا مضيئًا فوق ماء النهر الهادئ ويوسف يتأمله بإعجاب",
+      "mood_hint": "جمال طبيعي وضوء قمر ساحر",
+      "parent_cue": {
+        "text": "❓ اسأل طفلك: هل رأيت شكل الهلال في السماء من قبل؟ كيف يشبه القوس اللامع؟"
+      },
+      "text": "فَجْأَةً، ارْتَفَعَ فِي السَّمَاءِ الصَّافِيَةِ هِلَالٌ فِضِّيٌّ لَامِعٌ كَأَنَّهُ زَوْرَقٌ مَصْنُوعٌ مِنَ النُّورِ! مَدَّ الْقَمَرُ خَيْطًا طَوِيلًا مِنَ الضَّوْءِ الْبَرَّاقِ فَوْقَ صَفْحَةِ الْمَاءِ، فَصَارَ النَّهْرُ كَأَنَّ فِيهِ طَرِيقًا مَفْرُوشًا بِاللَّآلِئِ اللَّامِعَةِ.\n\nجَلَسَ يُوسُفُ فِي مُقَدِّمَةِ الْقَارِبِ، فَأَنَارَ ضَوْءُ الْقَمَرِ وَجْهَهُ وَابْتِسَامَتَهُ الْهَادِئَةَ. كَانَ طَائِرُ مَالِكِ الْحَزِينِ الْأَبْيَضُ يَقِفُ عَلَى طَرَفِ النَّهْرِ بِسَلَامٍ، يَنْظُرُ إِلَى يُوسُفَ كَأَنَّهُ يُلْقِي عَلَيْهِ تَحِيَّةَ الْمَسَاءِ.\n\nهَمَسَ يُوسُفُ فِي سِرِّهِ بِفَرَحٍ: «إِنَّهُ طَرِيقُ الْقَمَرِ.. سَأَتْبَعُ هَذَا النُّورَ الْفِضِّيَّ لِأَرَى إِلَى أَيْنَ يَأْخُذُنِي النَّهْرُ اللَّيْلَةَ!»"
+    },
+    {
+      "id": "story_013_p3",
+      "image_asset": "story_013_silver_path",
+      "layout": "full_illustration_text",
+      "scene_title": "الإبحار في طريق النور",
+      "image_prompt": "Warm, colorful, soft storybook illustration for children ages 4-8. Medium tracking shot of the wooden boat moving along the glowing ribbon of moonlight on the river. Small ripples catch silver reflections. Yousef rows with calm, steady rhythm, smiling as tiny glowing water bubbles trail behind the wooden oars.",
+      "alt_text": "القارب الخشبي يبحر بهدوء على طول الممر المضيء في النهر ويوسف يجدف برفق",
+      "mood_hint": "إيقاع مطمئن ورحلة ناعمة",
+      "parent_cue": {
+        "text": "🎭 اصنع صوت تجديف هادئ وبطيء: تَجـذِيف.. تَجـذِيف.. مـاءٌ رَقـراق"
+      },
+      "text": "أَنْزَلَ يُوسُفُ الْمِجْذَافَيْنِ فِي الْمَاءِ بِرِفْقٍ، فَانْطَلَقَ الْقَارِبُ يَسِيرُ بِنُعُومَةٍ فَائِقَةٍ فَوْقَ شَرِيطِ الضَّوْءِ الْفِضِّيِّ. كَانَتْ قَطَرَاتُ الْمَاءِ تَتَسَاقَطُ مِنْ طَرَفِ الْمِجْذَافِ فَتُحْدِثُ دَوَائِرَ صَغِيرَةً تَلْمَعُ وَتَتَّسِعُ بِلُطْفٍ.\n\nكَانَ الْهُدُوءُ يَعُمُّ الْمَكَانَ، وَلَا يُسْمَعُ إِلَّا حَفِيفُ النَّسِيمِ بَيْنَ أَوْرَاقِ الشَّجَرِ وَصَوْتُ انْسِيَابِ الْمَاءِ تَحْتَ قَاعِ الْقَارِبِ الْخَشَبِيِّ: «تَـشْ.. تَـشْ.. تَـشْ».\n\nشَعَرَ يُوسُفُ بِأَمَانٍ عَظِيمٍ؛ فَالضَّوْءُ كَانَ وَاضِحًا يُنِيرُ لَهُ كُلَّ صَخْرَةٍ وَكُلَّ شُجَيْرَةٍ، وَيَرْسُمُ أَمَامَهُ خَرِيطَةً مُضِيئَةً لَا يُمْكِنُ أَنْ يَضِلَّ فِيهَا أَبَدًا."
+    },
+    {
+      "id": "story_013_p4",
+      "image_asset": "story_013_glowing_fish",
+      "layout": "top_illustration_bottom_text",
+      "scene_title": "أسماك النهر الودودة",
+      "image_prompt": "Warm, colorful, soft storybook illustration for children ages 4-8. Close-up side view of the boat's edge: Yousef leans gently over the side with wide, admiring eyes. Just beneath the clear water surface, a school of friendly silver river fish swims alongside the boat, their scales catching the moonlight like swimming stars.",
+      "alt_text": "يوسف ينحني بلطف فوق حافة القارب ليشاهد أسماك النهر الفضية وهي تسبح بجواره تحت ضوء القمر",
+      "mood_hint": "دهشة بريئة وانسجام مع الكائنات",
+      "parent_cue": {
+        "text": "😄 لحظة ممتعة: انظر كيف تسبح الأسماك الفضية وتلعب كأنها ترقص ليوسف!"
+      },
+      "text": "انْحَنَى يُوسُفُ قَلِيلًا فَوْقَ حَافَّةِ الْقَارِبِ، فَرَأَى تَحْتَ سَطْحِ الْمَاءِ النَّقِيِّ مَجْمُوعَةً مِنْ أَسْمَاكِ النَّهْرِ الصَّغِيرَةِ ذَاتِ الْحَرَاشِفِ الْفِضِّيَّةِ اللَّامِعَةِ.\n\nكَانَتِ الْأَسْمَاكُ تَسْبَحُ بِجِوَارِ الْقَارِبِ فِي طَابُورٍ جَمِيلٍ، تَلْتَفُّ وَتَقْفِزُ قَفَزَاتٍ صَغِيرَةً جِدًّا كَأَنَّهَا نُجُومٌ مَائِيَّةٌ تُرَافِقُهُ فِي طَرِيقِهِ.\n\nابْتَسَمَ يُوسُفُ وَوَضَعَ طَرَفَ إِصْبَعِهِ فِي الْمَاءِ، فَلَمَسَتْهُ سَمَكَةٌ صَغِيرَةٌ بِزَعْنَفَتِهَا النَّاعِمَةِ قَبْلَ أَنْ تَغُوصَ بِرَشَاقَةٍ.. كَانَ يُوسُفُ يَشْعُرُ أَنَّ كُلَّ كَائِنَاتِ النَّهْرِ أَصْدِقَاؤُهُ اللَّيْلَةَ."
+    },
+    {
+      "id": "story_013_p5",
+      "image_asset": "story_013_reed_island",
+      "layout": "full_illustration_text",
+      "scene_title": "جزيرة القصب الهادئة واليراعات",
+      "image_prompt": "Warm, colorful, soft storybook illustration for children ages 4-8. The boat passes close to a small island of tall green papyrus and river reeds swaying in the night breeze. Glowing fireflies hover like tiny lanterns around the reeds. Yousef gazes up in quiet awe as a friendly night owl perches on a branch with kind eyes.",
+      "alt_text": "قارب يوسف يمر بجوار جزيرة قصب خضراء وتطير حولها حشرات مضيئة كأنها مصابيح صغيرة",
+      "mood_hint": "سحر لطيف وأضواء دافئة في الليل",
+      "parent_cue": {
+        "text": "✨ انظر إلى اليراعات المضيئة.. كأنها مصابيح سحرية صغيرة في الظلام!"
+      },
+      "text": "مَرَّ الْقَارِبُ بِجِوَارِ جَزِيرَةٍ صَغِيرَةٍ فِي وَسَطِ النَّهْرِ، كَانَتْ مَلِيئَةً بِأَعْوَادِ الْبَرْدِيِّ وَالْقَصَبِ الطَّوِيلِ الَّذِي يَتَمَايَلُ مَعَ الْهَوَاءِ بِرِقَّةٍ.\n\nوَفَوْقَ أَوْرَاقِ الْقَصَبِ، طَارَتْ مِئَاتُ الْيَرَاعَاتِ الْمُضِيئَةِ، تَتَلَأْلَأُ بِأَنْوَارٍ خَضْرَاءَ وَذَهَبِيَّةٍ دَافِئَةٍ كَأَنَّهَا مَصَابِيحُ عِيدٍ صَغِيرَةٌ مُعَلَّقَةٌ فِي الْفَضَاءِ.\n\nوَقَفَتْ بُومَةٌ طَيِّبَةُ الْمَلَامِحِ عَلَى غُصْنِ شَجَرَةِ صَفْصَافٍ قَرِيبَةٍ، تَرْمُقُ يُوسُفَ بِعَيْنَيْهَا الْمُسْتَدِيرَتَيْنِ الدَّافِئَتَيْنِ، وَأَصْدَرَتْ صَوْتًا هَادِئًا مُطَمْئِنًا: «هُــوو.. هُــوو»، كَأَنَّهَا تُبَارِكُ رِحْلَتَهُ اللَّطِيفَةَ."
+    },
+    {
+      "id": "story_013_p6",
+      "image_asset": "story_013_river_fork",
+      "layout": "text_over_image",
+      "scene_title": "الاختيار بين فرعي النهر",
+      "image_prompt": "Warm, colorful, soft storybook illustration for children ages 4-8. The river splits into two gentle waterways around a sandbar. Yousef pauses with the oars lifted, looking up thoughtfully at the moon. The moon's silver beam points clearly down the right waterway where water lilies bloom. Cool blue lighting.",
+      "alt_text": "النهر يتفرع إلى مجريين ويوسف يرفع المجدافين وينظر إلى شعاع القمر ليعرف الطريق الصحيح",
+      "mood_hint": "تفكير واسترشاد حكيم بالضوء",
+      "parent_cue": {
+        "text": "🤔 ماذا تتوقع؟ أي الممرين سيختار يوسف؟ الممر المظلم أم الممر المضيء؟"
+      },
+      "text": "وَصَلَ الْقَارِبُ إِلَى مَكَانٍ يَتَفَرَّعُ فِيهِ النَّهْرُ إِلَى مَجْرَيَيْنِ اثْنَيْنِ. تَوَقَّفَ يُوسُفُ وَرَفَعَ الْمِجْذَافَيْنِ قَلِيلًا عَنِ الْمَاءِ، وَنَظَرَ فِي حَيْرَةٍ بَسِيطَةٍ: أَيُّ الطَّرِيقَيْنِ أَجْمَلُ؟\n\nتَذَكَّرَ يُوسُفُ وَصِيَّةَ تِيتَا نَوَال: «حَيْثُمَا كُنْتَ يَا يُوسُفُ، انْظُرْ دَائِمًا إِلَى الضَّوْءِ الصَّادِقِ، فَهُوَ يَدُلُّكَ عَلَى الْأَمَانِ».\n\nنَظَرَ يُوسُفُ إِلَى الْأَعْلَى، فَرَأَى نُورَ الْهِلَالِ يَنْحَدِرُ بِوُضُوحٍ شَدِيدٍ نَحْوَ الْمَجْرَى الْأَيْمَنِ، حَيْثُ كَانَتْ تَطْفُو بَرَاعِمُ زُهُورٍ بَيْضَاءَ مُغْلَقَةٍ تَنْتَظِرُ اكْتِمَالَ اللَّيْلِ. جَذَبَ يُوسُفُ الْمِجْذَافَ الْأَيْمَنَ وَتَبِعَ النُّورَ دُونَ تَرَدُّدٍ!"
+    },
+    {
+      "id": "story_013_p7",
+      "image_asset": "story_013_lily_lagoon",
+      "layout": "full_illustration_text",
+      "scene_title": "بحيرة زنابق الماء المتفتحة",
+      "image_prompt": "Warm, colorful, soft storybook illustration for children ages 4-8. Breathtaking wide view of a hidden river cove blanketed in giant blooming white and pale blue water lilies (lotus flowers) opened under moonlight. The water reflects the starry sky like a mirror. Yousef's boat rests peacefully in the center.",
+      "alt_text": "مشهد مذهل لبحيرة مليئة بزنابق اللوتس البيضاء والزرقاء المتفتحة تحت ضوء القمر ويوسف في وسطهما مبهورًا",
+      "mood_hint": "روعة وانبهار وجمال أخّاذ",
+      "parent_cue": {
+        "text": "🎭 صف المشهد بنبرة إعجاب ساحرة: يا لروعة زنابق الماء البيضاء المضيئة!"
+      },
+      "text": "وَفِي نِهَايَةِ الْمَمَرِّ الْمَائِيِّ، انْفَتَحَ النَّهْرُ عَلَى بُحَيْرَةٍ سِرِّيَّةٍ سَاحِرَةٍ لَمْ يَرَ يُوسُفُ مِثْلَهَا مِنْ قَبْلُ! كَانَتِ الْبُحَيْرَةُ مُغَطَّاةً تَمَامًا بِزَنَابِقِ الْمَاءِ الْكَبِيرَةِ الَّتِي تَفَتَّحَتْ بَتَلَاتُهَا الْبَيْضَاءُ وَالزَّرْقَاءُ الرَّقِيقَةُ لِتَسْتَقْبِلَ ضَوْءَ الْقَمَرِ.\n\nانْتَشَرَتْ فِي الْهَوَاءِ رَائِحَةٌ عِطْرِيَّةٌ عَذْبَةٌ كَأَنَّهَا عِطْرُ الْجَنَّةِ، وَانْعَكَسَتِ النُّجُومُ عَلَى صَفْحَةِ الْمَاءِ حَوْلَ الزُّهُورِ حَتَّى بَدَا الْقَارِبُ كَأَنَّهُ يَسْبَحُ فِي وَسَطِ السَّمَاءِ الصَّافِيَةِ!\n\nوَقَفَ يُوسُفُ فِي قَارِبِهِ مَبْهُورًا، وَضَمَّ يَدَيْهِ إِلَى صَدْرِهِ فِي صَمْتٍ جَمِيلٍ وَامْتِنَانٍ عَمِيقٍ لِهَذَا الْجَمَالِ الْبَدِيعِ."
+    },
+    {
+      "id": "story_013_p8",
+      "image_asset": "story_013_gentle_return",
+      "layout": "top_illustration_bottom_text",
+      "scene_title": "رحلة العودة الآمنة",
+      "image_prompt": "Warm, colorful, soft storybook illustration for children ages 4-8. The boat drifts smoothly back toward the home village bank, guided by the familiar warm lantern light hanging on the wooden pier. Yousef sits comfortably, one hand trailing in the cool soothing water, wearing a peaceful smile.",
+      "alt_text": "القارب يعود بسلاسة نحو رصيف القرية المضاء بفانوس دافئ ويوسف يبتسم برضا وسعادة",
+      "mood_hint": "اطمئنان وعودة سالمة للديار",
+      "parent_cue": {
+        "text": "❓ اسأل طفلك: كيف يشعر الإنسان عندما يعود إلى بيته بعد مغامرة جميلة؟"
+      },
+      "text": "حَمَلَ يُوسُفُ فِي قَلْبِهِ صُورَةَ الْبُحَيْرَةِ الْمُزْهِرَةِ، وَاسْتَدَارَ بِقَارِبِهِ لِيَبْدَأَ رِحْلَةَ الْعَوْدَةِ. كَانَ تَيَّارُ النَّهْرِ اللَّطِيفُ يُسَاعِدُهُ عَلَى الْحَرَكَةِ بِسُهُولَةٍ وَيُسْرٍ.\n\nوَمِنْ بَعِيدٍ، لَمَحَ يُوسُفُ نُورَ الْفَانُوسِ الدَّافِئِ الْمُعَلَّقِ عَلَى رَصِيفِ قَرْيَتِهِ، حَيْثُ كَانَتْ تِيتَا نَوَال تَقِفُ تَنْتَظِرُهُ بِشَوْقٍ وَابْتِسَامَةٍ تَفِيضُ حَنَانًا.\n\nرَبَطَ يُوسُفُ الْقَارِبَ بِحَبْلِهِ الْمَتِينِ، وَأَمْسَكَ بِيَدِ جَدَّتِهِ الرَّقِيقَةِ، وَقَالَ لَهَا بِفَرَحٍ: «لَقَدْ تَبِعْتُ الْقَمَرَ يَا تِيتَا.. وَرَأَيْتُ أَجْمَلَ مَكَانٍ فِي الدُّنْيَا!»"
+    },
+    {
+      "id": "story_013_p9",
+      "image_asset": "story_013_peaceful_sleep",
+      "layout": "top_illustration_bottom_text",
+      "scene_title": "نوم هادئ وحلم جميل",
+      "image_prompt": "Warm, colorful, soft storybook illustration for children ages 4-8. Teta Nawal gently tucks Yousef into his cozy bed beside an arched window open to the starry night. Outside the window, the crescent moon shines down on the river. Yousef holds a small wooden toy boat on his pillow, sleeping peacefully.",
+      "alt_text": "تيتا نوال تغطي يوسف في فراشه الدافئ بجوار النافذة المطلة على النهر والقمر ويوسف ينام بسلام",
+      "mood_hint": "نوم هنيء وأحلام سعيدة مطمئنة",
+      "parent_cue": {
+        "text": "🎭 اختم القصة بهمسة نوم رقيقة ودعاء جميل: تصبح على خير وأحلام سعيدة!"
+      },
+      "text": "اسْتَلْقَى يُوسُفُ فِي فِرَاشِهِ الدَّافِئِ قُرْبَ النَّافِذَةِ الْمَفْتُوحَةِ عَلَى نَسِيمِ اللَّيْلِ. غَطَّتْهُ تِيتَا نَوَال بِلِحَافِهِ النَّاعِمِ، وَقَبَّلَتْ جَبِينَهُ قُبْلَةً طَيِّبَةً.\n\nكَانَ يُوسُفُ يَحْمِلُ بَيْنَ يَدَيْهِ قَارِبًا خَشَبِيًّا صَغِيرًا أَهْدَاهُ لَهُ جَدُّهُ، وَكَانَ ضَوْءُ الْهِلَالِ يَنْعَكِسُ بِرِقَّةٍ عَلَى وِسَادَتِهِ.\n\nأَغْمَضَ يُوسُفُ عَيْنَيْهِ، وَهُوَ يَسْمَعُ صَوْتَ النَّهْرِ يَهْمِسُ لَهُ بِأُغْنِيَةِ النَّوْمِ الْهَادِئَةِ.. وَعَرَفَ أَنَّهُ كُلَّمَا نَظَرَ إِلَى السَّمَاءِ، سَيَجِدُ دَائِمًا نُورًا يَهْدِيهِ وَيَمْلَأُ قَلْبَهُ بِالسَّلَامِ."
+    }
+  ]
+}

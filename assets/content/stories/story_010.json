@@ -1,0 +1,17 @@
+{
+  "id": "story_010",
+  "slug": "felfel_walbalona_alaanida",
+  "title": "فلفل والبالونة العنيدة",
+  "series": "felfel_wa_masayebih",
+  "language_mode": "egyptian_arabic",
+  "age_band": "4_5",
+  "estimated_minutes": 4,
+  "cover_asset": "cover_story_010",
+  "description": "بالونة مربوطة بذيل فلفل تقوده في جولة هزلية آمنة.",
+  "characters": ["felfel"],
+  "themes": ["humor"],
+  "end_question": "تفتكروا فلفل هيتخلص من البالونة إزاي؟",
+  "premium": false,
+  "version": 1,
+  "pages": []
+}

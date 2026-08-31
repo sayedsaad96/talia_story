@@ -1,0 +1,139 @@
+{
+  "id": "story_003",
+  "slug": "ikhtira_ammo_fawzy_elli_mabywaafsh",
+  "title": "اختراع عم فوزي اللي ما بيقفش",
+  "series": "haret_al_hakayat",
+  "language_mode": "egyptian_arabic",
+  "age_band": "6_7",
+  "estimated_minutes": 7,
+  "cover_asset": "cover_story_003",
+  "description": "عم فوزي يخترع مكنسة آلية عجيبة لتنظيف الحارة بالتروس والصابون، لكن المكنسة تنطلق بسرعة غير متوقعة في سباق مضحك، فيتعاون سليم وليلى وأهل الحارة لتركيب فرامل أمان ذكية.",
+  "characters": ["ammo_fawzy", "salim", "laila", "felfel", "teta_nawal"],
+  "themes": ["invention", "teamwork", "problem_solving", "humor"],
+  "end_question": "لو حبيت تخترع مكنسة ذكية تساعد في البيت، هتخليها تطلع صابون ولا ترش مية ورد؟",
+  "activity": {
+    "type": "design_prompt",
+    "prompt": "ارسم مع ماما أو بابا فكرة لاختراع مضحك بالتروس والعلب القديمة!"
+  },
+  "premium": false,
+  "version": 2,
+  "pages": [
+    {
+      "id": "story_003_p1",
+      "image_asset": "story_003_workshop_morning",
+      "layout": "top_illustration_bottom_text",
+      "scene_title": "صباح في ورشة النجارة",
+      "image_prompt": "Warm, colorful, soft storybook illustration for children ages 4-8. Wide interior of Ammo Fawzy's sunlit workshop. Sunbeams illuminate dust motes over wooden planks, antique clocks, brass gears, and colorful paint cans. Salim (8yo, mustard shirt, tool pouch) helps Ammo Fawzy tighten a brass screw on a wooden contraption on three wheels. Laila watches drawing in her notebook.",
+      "alt_text": "ورشة عم فوزي المليئة بالتروس والخشب وسليم يساعده في ربط مسمار لآلة خشبية بثلاث عجلات",
+      "mood_hint": "حماس وإثارة وابتكار ممتع",
+      "parent_cue": {
+        "text": "🎭 قلد صوت دقات الشاكوش والمسامير: تَـكْ تَـكْ تَـكْ!"
+      },
+      "text": "كانت شمس الصبح داخلة من شبابيك ورشة عم فوزي الكبيرة، منورة ترابيزات الخشب وعلب المسامير ولمعة التروس النحاسية. كان عم فوزي رابط مريلة الشغل، ونظارته فوق راسه، وماسك مفك فرنساوي كبير، وجنبه سليم ماسك مفتاح صواميل بحماس شديد.\n\nفي نص الورشة، كان واقف اختراع غريب شكله يضحك ويحير في نفس الوقت: عربية خشبية صغيرة بثلاث عجلات، راكب عليها صندوق تروس ساعات قديمة، ومروحة صغيرة من ريش النخل، ومن تحت طالع منها فرشتين كبار مصنوعين من ليف النخل الناعم.\n\nقالت ليلى وهي بترسم تفاصيل الآلة في دفترها: «يا عم فوزي، دي شكلها عربية سباق ولا غسالة؟»، ضحك عم فوزي وقال بفخر: «دي مكنسة الحارة السريعة الذكية! هتنضف الشارع في خمس دقايق وتطلع فقاقيع صابون معطرة كمان!»"
+    },
+    {
+      "id": "story_003_p2",
+      "image_asset": "story_003_first_start",
+      "layout": "full_illustration_text",
+      "scene_title": "أول تدويرة للاختراع",
+      "image_prompt": "Warm, colorful, soft storybook illustration for children ages 4-8. Ammo Fawzy pulling a small wooden starter lever on the three-wheeled wooden contraption. Small clockwork gears spin with a cheerful blur, little brass bells jingle on top, and two palm-leaf brushes at the bottom start sweeping in rapid circles. Ammo Fawzy, Salim, and Laila cheer with raised hands.",
+      "alt_text": "عم فوزي يسحب ذراع التشغيل والتروس تدور وتصدر رنين أجراس والفرش تدور بحيوية",
+      "mood_hint": "ترقب وفرحة انطلاق الآلة",
+      "parent_cue": {
+        "text": "🎭 اعمل صوت تدوير المحرك والتروس: تَـكْ تَـكْ زززززز جِـنْـجِـل!"
+      },
+      "text": "قرب عم فوزي من الدراع الخشبي الصغير اللي ورا، وبص لسليم وليلى وقال: «مستعدين يا أبطال؟ واحد.. اتنين.. انطلاااق!»، وسحب الدراع بقوة!\n\nوفجأة.. «تَـكْ.. كْـلِـيكْ.. زِزِزِزِزِ!».. بدأت التروس النحاسية تلف بسرعة فائقة، وأجراس نحاسية صغيرة فوق الآلة بدأت ترن بنغمة موسيقية مبهجة: «دِنْـج.. دِنْـج.. دِنْـج!».\n\nوالفرش اللي تحت لفت في دواير سريعة وبدأت تكنس نشارة الخشب وتلمها في الدرج السفلي بمنتهى النظافة والروعة! صقف سليم بحماس وقال: «الله يا عم فوزي! الاختراع شغال زي الساعة السويسرية بالظبط!»"
+    },
+    {
+      "id": "story_003_p3",
+      "image_asset": "story_003_rolling_out",
+      "layout": "top_illustration_bottom_text",
+      "scene_title": "الاختراع يجري في الحارة",
+      "image_prompt": "Warm, colorful, soft storybook illustration for children ages 4-8. The colorful rolling sweeping machine rolling merrily out of the workshop door onto the cobblestone alley, sweeping stray leaves into neat piles. Felfel the cat leaps onto a stone windowsill in mild comic surprise as the machine rolls past. Bright cheerful morning sunshine.",
+      "alt_text": "الآلة العجيبة تخرج مسرعة إلى الحارة وتنظف أوراق الشجر وفلفل يقفز متعجبًا على حافة الشباك",
+      "mood_hint": "مفاجأة مضحكة ونشاط صاخب",
+      "parent_cue": {
+        "text": "😄 لحظة مضحكة: شوف فلفل لما اتخض من المكنسة وودانه رجعت لورا!"
+      },
+      "text": "بس الحكاية ما وقفتش عند باب الورشة! العجلات الخشبية لمست أرضية الحارة المائلة شوية، والتروس زادت سرعتها، وفجأة انطلقت المكنسة لوحدها في الشارع وخرجت تجري في الحارة زي الحصان الصغير النشيط!\n\nكانت بتلف حوالين نفسها وتكنس ورق الشجر الناشف وتعمل منه أكوام صغيرة منظمة، والناس في البلكونات بتبص وتضحك ومبسوطين من منظر العربية الذكية.\n\nوفلفل، القط الشقي، كان ماشي بكسل في الشارع، وأول ما سمع رنة الأجراس وشاف الفرش بتجري وراه، نط نطة سريعة فوق حافة شباك عم رمضان وفتح عينيه مبرق كأنه بيقول: «إيه الكائن الخشبي العجيب اللي بيجري في أرضي ده؟!»"
+    },
+    {
+      "id": "story_003_p4",
+      "image_asset": "story_003_speeding_up",
+      "layout": "full_illustration_text",
+      "scene_title": "زيادة السرعة والمفاجأة",
+      "image_prompt": "Warm, colorful, soft storybook illustration for children ages 4-8. The rolling machine picking up speed down a gentle slope, its little windmill propeller spinning fast, releasing a cloud of harmless soap bubbles from its chimney. Ammo Fawzy jogs after it with an amused, flustered grin holding his cap, while Salim and Laila chase after it with laughing faces.",
+      "alt_text": "المكنسة تزيد سرعتها وتطلق فقاعات صابون ملونة في الهواء وعم فوزي والأطفال يجرون وراءها ضاحكين",
+      "mood_hint": "مغامرة ومطاردة لطيفة وسريعة",
+      "parent_cue": {
+        "text": "🎭 قلها بصوت سريع ومنفعل بمرح: يا خبر.. دي بتجري أسرع وأسرع!"
+      },
+      "text": "«يا عم فوزي.. هي ما فيهاش فرامل ولا إيه؟! ».. صرخ سليم وهو بيجري ورا الآلة وهو ميت من الضحك.\n\nحط عم فوزي إيده على راسه وجري وراها وهو بيعدل طاقيته وقال بصوت متلخبط ومضحك: «نسيت أركب يد الفرامل يا سليم! كنت هركبها بعد الشاي.. بس الآلة مستعجلة على النظافة!»\n\nوفي اللحظة دي، مروحة الصابون اشتغلت، وبدأت المكنسة تطلع مئات من فقاقيع الصابون الملونة اللي بتلمع بألوان قوس قزح في الهوا، وبقى الشارع كله كأنه احتفال كبير وفقاقيع بتطير في كل حتة!"
+    },
+    {
+      "id": "story_003_p5",
+      "image_asset": "story_003_neighborhood_chase",
+      "layout": "top_illustration_bottom_text",
+      "scene_title": "سباق مرح في الحارة",
+      "image_prompt": "Warm, colorful, soft storybook illustration for children ages 4-8. Dynamic wide shot of the friendly neighborhood chase: the little wooden machine rolling smoothly past colorful spice shop barrels, leaving a trail of shimmering bubbles. Neighbors lean from windows smiling and clapping. Salim raises his hand with an idea, pointing toward an alley shortcut.",
+      "alt_text": "أهل الحارة يبتسمون ويشجعون من النوافذ بينما المكنسة تمر بين براميل العطارة وتترك خلفها فقاعات",
+      "mood_hint": "تعاون وبهجة وألفة حارة دافئة",
+      "parent_cue": {
+        "text": "❓ اسأل طفلك: لو كنت بتجري مع سليم، كنت هتوقف المكنسة إزاي بدون ما تتكسر؟"
+      },
+      "text": "دخلت المكنسة الممر الضيق اللي جنب دكان العطارة، وريحة الصابون اختلطت بريحة القرفة والينسون، والكل كان بيجري ويشجع كأنهم في ماراثون رياضي لطيف.\n\nوقفت تيتا نوال في بلكونتها وسقفت وقالت: «الله ينور يا فوزي! الحارة بقت بتلمع وريحتها ورد وفل!»، بس المكنسة كانت رايحة في اتجاه الساحة المفتوحة اللي في آخر الحارة.\n\nوقف سليم فجأة وحط إيده على وسطه، وشاف المسار وقال لليلى: «ليلى! المكنسة هتدخل ساحة الشجرة.. لو قطعنا الطريق من ممر الورشة هنسبقها ونعملها مصد ناعم يوقفها بالراحة!»"
+    },
+    {
+      "id": "story_003_p6",
+      "image_asset": "story_003_salim_plan",
+      "layout": "text_over_image",
+      "scene_title": "خطة سليم الهندسية الذكية",
+      "image_prompt": "Warm, colorful, soft storybook illustration for children ages 4-8. Medium shot of Salim and Laila positioning a soft pile of clean straw and an oversized wooden bumper at the end of the courtyard path. Salim looks proud and focused, kneeling with his tool pouch ready, signaling to Ammo Fawzy with a thumbs-up.",
+      "alt_text": "سليم وليلى يضعان كومة قش نظيفة ومصد خشبي ناعم في مسار المكنسة وسليم يرفع إبهامه بنجاح",
+      "mood_hint": "تفكير هندسي وذكاء وسرعة بديهة",
+      "parent_cue": {
+        "text": "🤔 ماذا تتوقع؟ تفتكر خطة كومة القش هتنجح في توقيفها بأمان؟"
+      },
+      "text": "جري سليم وليلى من الممر المختصر، ووصلوا للساحة قبل المكنسة بدقيقتين كاملين. وبسرعة بديهة، جاب سليم شوية قش ناعم ونظيف من جنب الحديقة، وحط قدامهم لوح خشب عريض مبطن بقماش قديم عشان يمتص الصدمة وما يكسرش التروس.\n\nوقفت ليلى تظبط زوايا المصد، وسليم طلع مفك صغير من شنطته وجهز نفسه يمسك دراع التروس أول ما الآلة تهدي سرعتها.\n\nشاور سليم لعم فوزي اللي كان جاي بيجري من بعيد ورفع له إبهامه بعلامة «تمام يا عم فوزي.. الخط مقفول بأمان!»"
+    },
+    {
+      "id": "story_003_p7",
+      "image_asset": "story_003_gentle_stop",
+      "layout": "full_illustration_text",
+      "scene_title": "توقف الاختراع بسلام وبسمة",
+      "image_prompt": "Warm, colorful, soft storybook illustration for children ages 4-8. The whimsical wooden sweeping machine bumping gently into the soft straw barrier and coming to a smooth stop, ringing its little brass bell one final 'ding!'. A burst of giant rainbow soap bubbles floats into the air. Salim, Laila, and Ammo Fawzy burst into joyful laughter, high-fiving each other.",
+      "alt_text": "المكنسة تصطدم بنعومة في كومة القش وتتوقف وترن رنة جرس أخيرة والجميع يضحكون ويتبادلون التحية",
+      "mood_hint": "ارتياح وفرح وضحك مشترك",
+      "parent_cue": {
+        "text": "😄 قل صوت التوقف الناعم: طَـشّ.. ودِنْــج الأخيرة.. وهاي فايف قوي!"
+      },
+      "text": "وصلت المكنسة وهي بتلف الفرش بحماس، ودخلت وسط كومة القش.. «طَـشّ!».. هديت سرعتها في ثواني، وخبط المصد برقة ووقفت التروس عن الدوران، ورنت الأجراس رنة نهائية ناعمة: «دِنْـج!». وطلعت آخر فقاعة صابون عملاقة طارت فوق الشجرة وانفجرت برشة مية خفيفة منعشة!\n\nوصل عم فوزي وهو بينهج وشه مورد من الجري، وأول ما لقى الاختراع سليم وواقف مكانه، قعد على دكة الحجر وضحك من كل قلبه، وضرب كفه في كف سليم وليلى «هاي فايف» عالي سمع في الحارة كلها!\n\nقال عم فوزي: «يا سليم يا ابني، أنت مش مساعد نجار.. أنت مهندس إنقاذ حقيقي!»"
+    },
+    {
+      "id": "story_003_p8",
+      "image_asset": "story_003_fixing_brake",
+      "layout": "top_illustration_bottom_text",
+      "scene_title": "إضافة فرامل الأمان",
+      "image_prompt": "Warm, colorful, soft storybook illustration for children ages 4-8. Ammo Fawzy and Salim working together side-by-side on the stopped machine, installing a sturdy wooden handbrake with a big red wooden knob. Laila paints a smiling cartoon face on the front bumper with red and yellow paint. Mutual learning, craftsmanship, and warmth.",
+      "alt_text": "عم فوزي وسليم يركبان ذراع فرامل أحمر جميل للمكنسة وليلى ترسم وجهًا مبتسمًا على مقدمة الآلة",
+      "mood_hint": "إتقان وتعلم وإضافة لمسات فنية حلوة",
+      "parent_cue": {
+        "text": "❓ اسأل طفلك: ليه مهم لما نعمل أي اختراع أو لعبة نتأكد من الأمان أول حاجة؟"
+      },
+      "text": "رجعوا الورشة وجابوا الأدوات، وقعد عم فوزي يعلم سليم إزاي يصنع فرامل احتكاك خشبية قوية بمقبض أحمر كبير وسهل الإمساك، بحيث لما أي حد يشد المقبض، التروس تقف في لحظتها من غير ما تتأثر.\n\nوفي نفس الوقت، مسكت ليلى الفرشاة وعلب الألوان، ورسمت على مقدمة المكنسة وش كرتوني مبتسم وعيون مدورة جميلة، وكتبت فوقيها بخط أنيق: «مكنسة الحارة السعيدة».\n\nبص سليم للاختراع بعد التعديل وقال بفخر: «دلوقتي بقت جاهزة للاستخدام الآمن والمسؤول في كل حارة وشارع!»"
+    },
+    {
+      "id": "story_003_p9",
+      "image_asset": "story_003_celebration",
+      "layout": "top_illustration_bottom_text",
+      "scene_title": "نجاح الاختراع ونظافة الحارة",
+      "image_prompt": "Warm, colorful, soft storybook illustration for children ages 4-8. Warm sunset gathering in the cobblestone square: the alley is sparkling clean, the little wooden machine stands decorated with fresh flowers, and Teta Nawal serves cold lemonade to Ammo Fawzy, Salim, and Laila as neighbors gather around chatting cheerfully. Golden sunset lighting.",
+      "alt_text": "ساحة الحارة النظيفة عند الغروب والجميع يشربون الليموناضة الباردة مع تيتا نوال والمكنسة مزينة بالورد",
+      "mood_hint": "بهجة واحتفال ونجاح وفخر عظيم",
+      "parent_cue": {
+        "text": "🎭 اختم القصة بابتسامة فخر ونبرة دافية: شكرًا يا صناع الحارة الأبطال!"
+      },
+      "text": "على وقت العصر، كانت أرضية الحارة كلها بتبرق وبتلمع من النظافة، وريحة الصابون والنعناع مالية الجو بانتعاش جميل.\n\nنزلت تيتا نوال بصينية ليمون بالنعناع مثلج وكوبايات بتلمع، ووزعت على عم فوزي وسليم وليلى اللي كانوا قاعدين فرحانين بنتيجة تعبهم وفكرتهم.\n\nحطت ليلى طوق ورد صغير على رأس المكنسة، ووقف عم فوزي وقال: «كل غلطة في الشغل هي فرصة نتعلم منها إزاي نطور اختراعاتنا للأحسن!»، وضحك الجميع وهم بيشوفوا فلفل نايم بأمان جنب العجلة، عارف إن مكنسة الحارة بقت صاحبته الجديدة!"
+    }
+  ]
+}

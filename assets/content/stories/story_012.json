@@ -1,0 +1,17 @@
+{
+  "id": "story_012",
+  "slug": "sibaq_alaarabeya_alkarton",
+  "title": "سباق العربية الكرتون",
+  "series": "haret_al_hakayat",
+  "language_mode": "egyptian_arabic",
+  "age_band": "6_7",
+  "estimated_minutes": 7,
+  "cover_asset": "cover_story_012",
+  "description": "الأطفال يبنون عربات كرتون ويتعلمون التعاون بدل التركيز على الفوز.",
+  "characters": ["laila", "salim"],
+  "themes": ["cooperation", "persistence"],
+  "end_question": "إيه اللي أهم في السباق: الفوز ولا اللعب سوا؟",
+  "premium": false,
+  "version": 1,
+  "pages": []
+}

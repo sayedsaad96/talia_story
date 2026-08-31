@@ -1,0 +1,113 @@
+{
+  "id": "story_002",
+  "slug": "felfel_wal_samaka_al_mostahila",
+  "title": "فلفل والسمكة المستحيلة",
+  "series": "felfel_wa_masayebih",
+  "language_mode": "egyptian_arabic",
+  "age_band": "4_5",
+  "estimated_minutes": 5,
+  "cover_asset": "cover_story_002",
+  "description": "القط فلفل يشم رائحة شهية في الحارة ويلمح سمكة ذهبية براقة تطير فوق الأسطح، فيخوض مغامرة تسلق كوميدية مضحكة تنتهي بهبوط ناعم في سلة الغسيل ومفاجأة لذيذة من تيتا نوال.",
+  "characters": ["felfel", "ammo_fawzy", "teta_nawal", "laila", "salim"],
+  "themes": ["humor", "curiosity", "cats", "comfort"],
+  "end_question": "لو قطتك شافت سمكة بتلمع في الهوا، تفتكر هتعمل إيه عشان تمسكها؟",
+  "activity": {
+    "type": "sound_imitation",
+    "prompt": "يلا نقلد صوت مواء فلفل لما كان بيطلب السردينة من تيتا نوال: ميااااووو!"
+  },
+  "premium": false,
+  "version": 2,
+  "pages": [
+    {
+      "id": "story_002_p1",
+      "image_asset": "story_002_morning_smell",
+      "layout": "full_illustration_text",
+      "scene_title": "فلفل يشم رائحة سمك",
+      "image_prompt": "Warm, colorful, soft storybook illustration for children ages 4-8. Felfel the orange-and-white cat standing on top of a low courtyard stone wall, sniffing the air with an ecstatic, dreamy face and dilated round green eyes. Whimsical soft swirling scent lines with tiny sparkling fish shapes float in the air toward his twitching pink nose. Morning sunshine, vibrant colorful street background.",
+      "alt_text": "القط فلفل يقف فوق سور الحجر ويشم الهواء بفضول وعيناه الخضراوان واسعتان ومرحتان",
+      "mood_hint": "مرح خفيف وفضول صباحي شهي",
+      "parent_cue": {
+        "text": "🎭 اعمل صوت استنشاق عميق ومضحك: شششششم.. إيه الريحة الحلوة دي؟"
+      },
+      "text": "صحا فلفل، القط البرتقالي في أبيض، صاحب الودن الشمال المقصوصة المشهورة في الحارة كلها. فرد إيديه الاتنين وعمل تمطيطة قطط طويلة جدًا، وهز ديله الأبيض المنفوش.\n\nوفجأة.. حرك فلفل مناخيره البمبي الصغيرة يمين وشمال.. «شَمْ.. شَمْ.. شَمْ!».. في ريحة خطيرة في الجو! ريحة سمك طازة بتطير مع هوا الصباح وتلف حوالين شواربه البيضا.\n\nبرق فلفل بعينيه الخضر الواسعين وفتح بقه الصغير وقال بمواء حماسي: «ميااااو! ده ميعاد الصيد الكبير وصل لحد عندي!»"
+    },
+    {
+      "id": "story_002_p2",
+      "image_asset": "story_002_fish_spotting",
+      "layout": "top_illustration_bottom_text",
+      "scene_title": "رؤية السمكة العجيبة",
+      "image_prompt": "Warm, colorful, soft storybook illustration for children ages 4-8. Low-angle shot from behind Felfel's back, showing him staring up at Ammo Fawzy's rooftop where a gleaming brass fish-shaped wind chime weather vane spins merrily in the breeze, throwing bright dancing sunbeams down to the street. Felfel's ears are perked forward, tail twitching with high excitement.",
+      "alt_text": "فلفل ينظر لأعلى نحو سطح عم فوزي حيث تدور سمكة نحاسية براقة وتلمع في الشمس",
+      "mood_hint": "انبهار ومفاجأة مضحكة",
+      "parent_cue": {
+        "text": "❓ اسأل طفلك: تفتكر السمكة اللي بتلمع فوق دي سمكة حقيقية ولا لعبة؟"
+      },
+      "text": "طلع فلفل فوق سور الحجر عشان يشوف الريحة جاية منين بالظبط. بص لفوق على سطح ورشة عم فوزي.. ولقى مفاجأة مذهلة ما صدقهاش!\n\nكانت في سمكة ذهبية كبيرة بتلمع في ضوء الشمس، وبتلف مع الهوا وترمي أنوار صغيرة راقصة على الحيطان! كانت السمكة النحاسية اللي عم فوزي ركبها على السطح عشان تقيس اتجاه الرياح، بس فلفل افتكرها سمكة سحرية بتطير في السما!\n\nهز فلفل كتافه المستديرة وقال في سره بثقة تامة: «السمكة الذهبية دي بتاعتي أنا وبس.. ولازم أطلع أصطادها حالاً!»"
+    },
+    {
+      "id": "story_002_p3",
+      "image_asset": "story_002_climbing_attempt",
+      "layout": "top_illustration_bottom_text",
+      "scene_title": "محاولة التسلق المضحكة",
+      "image_prompt": "Warm, colorful, soft storybook illustration for children ages 4-8. Action comedy moment: Felfel scrambling up a wooden ladder leaning against a wall, his round tummy jiggling slightly, white paws gripping the rungs. Below him, Ammo Fawzy looks out from his workshop window with a wide amused smile and hands on his hips. Bright sunny day, playful slapstick energy.",
+      "alt_text": "القط فلفل يتسلق درجات سلم خشبي وبطنه المستديرة تتمايل وعم فوزي يراقبه مبتسمًا",
+      "mood_hint": "حركة ومغامرة كوميدية خفيفة",
+      "parent_cue": {
+        "text": "😄 لحظة مضحكة: قلد حركة رجلين فلفل وهو بيحاول يتسلق السلم بسرعة!"
+      },
+      "text": "شاف فلفل سلم خشب طويل سنده عم فوزي على حيطة الورشة. حط فلفل كفه الأبيض الأول على أول درجة.. «تَـكْ!».. وبعدين الكف التاني.. «تَـكْ!».\n\nوبدأ يتسلق خطوة ورا خطوة، وبطنه المستديرة الحلوة تتهز يمين وشمال مع كل حركة. كان عم فوزي بيبص عليه من شباك الورشة وهو حاطط إيديه في جنبه وبيضحك بصوت واطي: «رايح فين يا فلفل يا شقي؟ السمكة دي نحاس مش للأكل يا بطل!»\n\nبس فلفل ما كانش بيسمع كلام حد.. كانت عينه مركزة على لمعة الدهب فوق السطح!"
+    },
+    {
+      "id": "story_002_p4",
+      "image_asset": "story_002_the_jump",
+      "layout": "full_illustration_text",
+      "scene_title": "القفزة الكبيرة في الهواء",
+      "image_prompt": "Warm, colorful, soft storybook illustration for children ages 4-8. Mid-air freeze frame: Felfel leaping heroically from a wooden crate toward a soft laundry line, all four paws spread out, round eyes wide with comedic concentration. Laundry pegs and a colorful patterned towel gently flutter. Harmless, cheerful, cartoon-comic rhythm.",
+      "alt_text": "فلفل يقفز في الهواء ويفرد أطرافه الأربعة بتركيز كوميدي رائع نحو حبل الغسيل",
+      "mood_hint": "تشويق كرتوني ممتع وآمن",
+      "parent_cue": {
+        "text": "🎭 قلها بصوت حماسي بطيء: واااااحـد.. اثنيــــن.. هُوووووب وقَفَـــــز!"
+      },
+      "text": "وصل فلفل لآخر السلم ووقف على صندوق خشب عالي. هز وسطه تلات مرات يمين وشمال عشان يظبط القفزة التاريخية، وعينيه الخضرا مركزة تمامًا.\n\n«واحد.. اتنين.. تلاتة.. هُووووب!».. طار فلفل في الهوا زي الطيارة، وفرد رجليه الأربعة بمشهد بطولي مضحك جدًا!\n\nوفـي الهوا.. مد كفه عشان يخطف السمكة.. بس الهوا لف السمكة النحاس بعيد شوية.. وبدل ما يمسك السمكة، فلفل لقى نفسه نازل في الهوا زي ريشة قطنية ناعمة!"
+    },
+    {
+      "id": "story_002_p5",
+      "image_asset": "story_002_laundry_basket",
+      "layout": "text_over_image",
+      "scene_title": "هبوط ناعم في السلة",
+      "image_prompt": "Warm, colorful, soft storybook illustration for children ages 4-8. Felfel poking his head out of a large woven wicker basket filled with fluffy, fresh-folded colorful towels. He has a dazed but proud expression with a towel resting on his head like a silly hat. Salim and Laila are peeking around the corner giggling with hands over their mouths. Soft warm balcony lighting.",
+      "alt_text": "فلفل داخل سبت غسيل مليء بالفوط الناعمة وفوق رأسه فوطة صغيرة كأنها قبعة وليلى وسليم يضحكان",
+      "mood_hint": "ضحك وراحة وأمان تام",
+      "parent_cue": {
+        "text": "😄 اضحك مع طفلك بصوت عالي: بُـوووف! وقع في نص الفوط النظيفة!"
+      },
+      "text": "«بُـوووف!».. هبط فلفل هبوط ناعم ومريح جدًا جوه سبت خوص كبير مليان فوط وملايات ملونة ونظيفة كانت تيتا نوال لسه غسلاها وحطاها في الشمس!\n\nطلع فلفل راسه بالراحة من وسط الفوط، وكانت في فوطة صفرا صغيرة نازلة فوق ودانه كأنها طاقية مضحكة! نفض شنبه وبص حواليه بعزة نفس كأنه كان قاصد ينزل جوه السبت من الأول خالص!\n\nكانت ليلى وسليم واقفين بيتفرجوا عليه وحاطين إيديهم على بقهم من كتر الضحك، وقال سليم: «أشطر قط غطاس في الحارة كلها يا فلفل!»"
+    },
+    {
+      "id": "story_002_p6",
+      "image_asset": "story_002_teta_treat",
+      "layout": "top_illustration_bottom_text",
+      "scene_title": "وجبة حقيقية لذيذة من تيتا نوال",
+      "image_prompt": "Warm, colorful, soft storybook illustration for children ages 4-8. Teta Nawal (warm grandmother, plum scarf) smiling kindly as she sets a small ceramic plate with a real cooked sardine on a sunny kitchen doorstep. Felfel trots toward it with tail high in the air and a joyful smug expression, realizing real fish is much better than brass wind chimes.",
+      "alt_text": "تيتا نوال تقدم طبق سمك سردين شهي للقط فلفل على عتبة المطبخ وهو يقترب بسعادة وفخر",
+      "mood_hint": "كرم ومحبة وطعم لذيذ",
+      "parent_cue": {
+        "text": "🎭 اعمل صوت القطة وهي بتأكل مبسوطة: نَمْ.. نَمْ.. نَمْ.. يا سلام على السردين!"
+      },
+      "text": "فتحت تيتا نوال باب المطبخ وخرجت وهي شايلة طبق فخار صغير فيه سمكة سردينة مشوية وريحتها تجنن بجد، مش نحاس ولا لعبة!\n\nحطت تيتا نوال الطبق على الأرض وطبطبت على ضهر فلفل بحنان وقالت له بضحكة طيبة: «سيبك من سمكة السطوح يا فلفل، السمك الحقيقي هنا أهو يا بطل الحارة!»\n\nجري فلفل على الطبق ومسح خده في رجل تيتا نوال بحب، وبدأ ياكل السردينة بشهية كبيرة وهو بيطلع صوت خرخرة عالي ومبسوط: «خِـرْ.. خِـرْ.. خِـرْ.. نَمْ نَمْ!»"
+    },
+    {
+      "id": "story_002_p7",
+      "image_asset": "story_002_sleepy_cat",
+      "layout": "full_illustration_text",
+      "scene_title": "نوم هادئ وشبعان",
+      "image_prompt": "Warm, colorful, soft storybook illustration for children ages 4-8. Cozy close-up of Felfel curled up fast asleep on a warm woven rug in the afternoon sun, belly round and content, with one white paw tucked over his nose. Next to him rests a tiny woven fish toy Laila made for him. Warm amber afternoon rays, peaceful and sleepy vibe.",
+      "alt_text": "القط فلفل نائم في الشمس على سجادة دافئة وبجانبه لعبة سمكة قماش صغيرة صنعوها له بحب",
+      "mood_hint": "هدوء واسترخاء ونوم هنيء",
+      "parent_cue": {
+        "text": "🎭 اقفل القصة بهمس ناعم وتثاؤب لطيف استعداداً للنوم"
+      },
+      "text": "بعد ما شبع فلفل ومسح وشه بكفوفه البيضا لحد ما بقى يبرق، مشي بخطوات كسلانة ونام على السجادة الصغيرة اللي في الشمس جنب باب بيت ليلى.\n\nحطت ليلى جنبه سمكة صغيرة من القماش الملون كانت عاملاها له هدية، فضمها فلفل بإيديه وهو مغمض عينيه ومبتسم في نومه.\n\nنام فلفل نوم عميق وهو بيحلم ببحار مليانة سمك سردين حقيقي.. وعارف إن بكره في الحارة في مغامرة جديدة وشقاوة تانية مستنياه!"
+    }
+  ]
+}

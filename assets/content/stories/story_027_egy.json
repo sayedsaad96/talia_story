@@ -1,0 +1,18 @@
+{
+  "id": "story_027_egy",
+  "slug": "alfanous_alazi_lam_yodee_egy",
+  "title": "الفانوس الذي لم يضئ",
+  "series": "haret_al_hakayat",
+  "language_mode": "egyptian_arabic",
+  "age_band": "6_7",
+  "estimated_minutes": 7,
+  "cover_asset": "cover_story_027",
+  "description": "في ليلة رمضانية، فانوس لا يعمل يدفع الأطفال لصنع بديل يدوي جميل.",
+  "characters": ["laila", "salim"],
+  "themes": ["persistence", "family_connection"],
+  "end_question": "لو الفانوس بوظ عندكم، هتعملوا فانوس بديل إزاي؟",
+  "story_group_id": "group_027_alfanous_alazi_lam_yodee",
+  "premium": false,
+  "version": 1,
+  "pages": []
+}

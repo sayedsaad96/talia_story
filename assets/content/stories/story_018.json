@@ -1,0 +1,17 @@
+{
+  "id": "story_018",
+  "slug": "baaea_alnojoom",
+  "title": "بائع النجوم",
+  "series": "hakayat_teta_nawal",
+  "language_mode": "msa_simplified",
+  "age_band": "6_7",
+  "estimated_minutes": 8,
+  "cover_asset": "cover_story_018",
+  "description": "حكاية خيالية عن رجل يدّعي بيع النجوم، وطفلة تكشف جمال النظر للسماء مجانًا.",
+  "characters": ["teta_nawal"],
+  "themes": ["honesty", "curiosity"],
+  "end_question": "ما أجمل شيء رأيته في السماء مجانًا؟",
+  "premium": false,
+  "version": 1,
+  "pages": []
+}

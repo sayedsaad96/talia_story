@@ -1,0 +1,17 @@
+{
+  "id": "story_021",
+  "slug": "alhadiqa_ali_istayqazat_laylan",
+  "title": "الحديقة التي استيقظت ليلًا",
+  "series": "hakayat_teta_nawal",
+  "language_mode": "msa_simplified",
+  "age_band": "6_7",
+  "estimated_minutes": 8,
+  "cover_asset": "cover_story_021",
+  "description": "اكتشاف حيوانات ونباتات تنشط ليلًا في قصة هادئة.",
+  "characters": ["teta_nawal"],
+  "themes": ["curiosity"],
+  "end_question": "أي حيوانات تعرف أنها تنشط في الليل؟",
+  "premium": false,
+  "version": 1,
+  "pages": []
+}

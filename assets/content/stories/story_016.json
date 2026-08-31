@@ -1,0 +1,17 @@
+{
+  "id": "story_016",
+  "slug": "sirr_alhajar_aldafi",
+  "title": "سر الحجر الدافئ",
+  "series": "nadi_almustakshifin",
+  "language_mode": "msa_simplified",
+  "age_band": "6_7",
+  "estimated_minutes": 7,
+  "cover_asset": "cover_story_016",
+  "description": "الأطفال يفحصون حجرًا دافئًا ويكتشفون أثر الشمس وتخزين الحرارة.",
+  "characters": ["laila", "salim"],
+  "themes": ["curiosity"],
+  "end_question": "ما الأشياء التي تسخن في الشمس عندك في البيت؟",
+  "premium": false,
+  "version": 1,
+  "pages": []
+}

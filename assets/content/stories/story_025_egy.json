@@ -1,0 +1,153 @@
+{
+  "id": "story_025_egy",
+  "slug": "bab_akher_al_mamar_egy",
+  "title": "باب آخر الممر",
+  "series": "nadi_almustakshifin",
+  "language_mode": "egyptian_arabic",
+  "age_band": "6_7",
+  "estimated_minutes": 8,
+  "cover_asset": "cover_story_025",
+  "story_group_id": "group_025",
+  "description": "ليلى وسليم يعثران على مفتاح نحاسي قديم يفتح بابًا مهجورًا في نهاية ممر الطابق العلوي، ليكتشفا مرسم العائلة السري المليء بالألعاب الخشبية والأدوات الفلكية ودفاتر الرسومات القديمة.",
+  "characters": ["laila", "salim", "teta_nawal", "ammo_fawzy"],
+  "themes": ["curiosity", "discovery", "heritage", "art", "family_memory"],
+  "end_question": "لو فتحت باب سرى في بيت قديم، تحب تلاقي جواه مرسم ألوان ولا ورشة اختراعات؟",
+  "activity": {
+    "type": "creative_drawing",
+    "prompt": "ارسم في ورقة بيضاء شكلاً لمفتاح سحري يعجبك، وتخيل الباب اللي يقدر يفتحه!"
+  },
+  "premium": false,
+  "version": 2,
+  "pages": [
+    {
+      "id": "story_025_p1",
+      "image_asset": "story_025_hallway_exploration",
+      "layout": "full_illustration_text",
+      "scene_title": "استكشاف الممر القديم",
+      "image_prompt": "Warm, colorful, soft storybook illustration for children ages 4-8. Laila and Salim walking quietly down a sun-dappled upstairs hallway lined with framed vintage botanical prints and an oriental runner rug. At the far end of the hallway stands an arched wooden door carved with leaf motifs. Afternoon sunlight slants through high arched windows.",
+      "alt_text": "ليلى وسليم يمشيان في ممر علوي هادئ تملؤه الشمس نحو باب خشبي مقوس في نهاية الممر",
+      "mood_hint": "غموض لطيف وفضول استكشافي",
+      "parent_cue": {
+        "text": "🎭 قلها بصوت فيه همس وتشويق: يا ترى الباب ده مقفول من إمتى؟"
+      },
+      "text": "في يوم إجازة هادي ومشمس في بيت العيلة الكبير، كانت ليلى وسليم بيتمشوا في ممر الدور التاني اللي أرضيته خشب باركيه بيزيق برقة تحت خطواتهم، والحيطان معلق عليها براويز قديمة لرسومات نباتات وورود.\n\nفي آخر الممر الطويل، كان في باب خشب أرو عتيق شكله مختلف عن كل أبواب البيت: باب مقوس بنقوش نباتية محفورة يدويًا، وعليه قفل حديد قديم متغطي بطبقة خفيفة من التراب كأنه ما اتفتحش من سنين طويلة.\n\nوقفت ليلى ولمست النقوش وقالت وهي بتعدل شنطة دفترها: «كل مرة باجي هنا بسأل نفسي: إيه اللي ورا الباب ده يا سليم؟ وليه هو الوحيد اللي دايمًا مقفول؟»\n\nرد سليم وهو بيبص بدقة على فتحة القفل: «اللي يحل اللغز ده هو المفتاح الصح.. وأنا واثق إن المفتاح مستخبي قريب هنا!»"
+    },
+    {
+      "id": "story_025_p2",
+      "image_asset": "story_025_brass_key",
+      "layout": "top_illustration_bottom_text",
+      "scene_title": "العثور على المفتاح في الدرج",
+      "image_prompt": "Warm, colorful, soft storybook illustration for children ages 4-8. Close-up shot: Salim pulls open a wooden drawer in a vintage hallway console table, revealing a heavy, polished brass key tied with a faded emerald ribbon. Laila leans over his shoulder with wide sparkling eyes, holding her notebook. Warm golden light.",
+      "alt_text": "سليم يفتح درج طاولة خشبية قديمة ويجد مفتاحًا نحاسيًا ثقيلاً مربوطًا بشريط أخضر زمردي",
+      "mood_hint": "لحظة العثور على الدليل الأول",
+      "parent_cue": {
+        "text": "😄 لحظة اكتشاف: بص على لمعة المفتاح النحاس لما النور ضرب فيه!"
+      },
+      "text": "بدأ الصاحبان يدوروا في ترابيزة الكونسول الخشبية اللي محطوطة جنب الباب. فتح سليم الدرج الصغير اللي في النص براحة شديدة.. «صَـرِير خفيف.. كْـرِيكْ!».\n\nجوه الدرج، وسط شوية أزرار قديمة وخيوط ملونة، لمعت حاجة نحاسية بتبرق تحت شعاع الشمس: مفتاح نحاس أصفر تقيل ومحفور في رأسه شكل ورقة شجر صغيرة شبه النقوش اللي على الباب بالظبط، ومربوط فيه شريط قماش أخضر زمردي حرير!\n\nمسك سليم المفتاح بإيديه وقال بفرحة كبيرة: «لقيته يا ليلى! شوفي نقش ورقة الشجر.. ده معمول مخصوص للباب ده بالذات!»\n\nكتبت ليلى في دفترها بسرعة: «تم العثور على المفتاح النحاسي في الدرج السري!»"
+    },
+    {
+      "id": "story_025_p3",
+      "image_asset": "story_025_turning_key",
+      "layout": "text_over_image",
+      "scene_title": "فتح القفل العتيق",
+      "image_prompt": "Warm, colorful, soft storybook illustration for children ages 4-8. Salim inserting the brass key into the antique iron keyhole on the carved wooden door. Laila places a hand encouragingly on the wooden handle. Both children hold their breath with happy suspense and focused smiles.",
+      "alt_text": "سليم يضع المفتاح في ثقب القفل القديم وليلى تمسك مقبض الباب بترقب وابتسامة",
+      "mood_hint": "تشويق ممتع قبل المفاجأة",
+      "parent_cue": {
+        "text": "🎭 اعمل صوت تدوير المفتاح القديم في القفل: كْـلِـيكْ.. طَـكْ!"
+      },
+      "text": "قرب سليم من الباب وحط طرف المفتاح في ثقب القفل الحديدي. المفتاح دخل بسلاسة كأنه متفصل عليه بالمللي.\n\nأخد سليم نفس عميق، ولف المفتاح بالراحة.. «كْـلِـيكْ.. طَـق!».. اتحرك لسان القفل الداخلي بصوت رنة مريحة وممتعة جدًا!\n\nحطت ليلى إيدها على الأكرة الخشبية المدورة وزقتها برفق للأمام.. بدأ الباب ينفتح خطوة خطوة، وريحة ورق قديم وخشب صندل دافي بدأت تطلع وتملى الممر."
+    },
+    {
+      "id": "story_025_p4",
+      "image_asset": "story_025_door_opens",
+      "layout": "full_illustration_text",
+      "scene_title": "انبعاث الضوء والمفاجأة",
+      "image_prompt": "Warm, colorful, soft storybook illustration for children ages 4-8. The wooden door swings gently open, revealing a sunlit attic studio filled with wonders: antique telescopes, stacked hardbound sketchbooks, brass globe models of the planets, dried flowers in glass frames, and colorful kites on wooden easels. Golden sunbeams pour in.",
+      "alt_text": "الباب يفتح على مصراعيه وضوء الشمس الذهبي ينير غرفة علوية واسعة مليئة باللوحات والمناظير والألعاب الخشبية",
+      "mood_hint": "انبهار عظيم وسحر حقيقي",
+      "parent_cue": {
+        "text": "🎭 افتح بوقك وعينيك بانبهار: يا ســـــلام.. إيه كل الجمال ده؟!"
+      },
+      "text": "انفتح الباب بالكامل، ودخلت خيوط شمس العصر الدهبية تنور المكان.. وظهرت قدامهم أوضة واسعة جداً بسقف عالي وشباك كبير مقوس باصص على حدائق الحارة كلها!\n\nالأوضة ما كانتش مخزن كراكيب خالص، دي كانت مرسم ومعمل فني سري كامل:\n- حوامل لوحات خشبية عليها رسومات مائية ملونة.\n- تلسكوب نحاسي عتيق موجه ناحية السما.\n- كرات أرضية وفلكية صغيرة بتلف على قواعد خشب.\n- وإطارات زجاجية فيها زهور ونباتات مجففة محفوظة بأناقة فائقة.\n\nوقفت ليلى وسليم مذهولين من روعة المكان وجماله، وقال سليم بصوت واطي: «دي مش أوضة عادية يا ليلى.. ده عالم كامل من الإبداع!»"
+    },
+    {
+      "id": "story_025_p5",
+      "image_asset": "story_025_art_studio",
+      "layout": "top_illustration_bottom_text",
+      "scene_title": "اكتشاف مرسم الجد",
+      "image_prompt": "Warm, colorful, soft storybook illustration for children ages 4-8. Medium wide shot of Laila walking between wooden easels in the studio, gently touching the frame of a painting showing the neighborhood decades ago. Salim inspects a brass mechanical globe on a center table, spinning it with his finger.",
+      "alt_text": "ليلى تتأمل لوحة فنية قديمة للحارة وسليم يدير مجسم الكرة الفلكية النحاسية بإصبعه",
+      "mood_hint": "تأمل وتقدير للفن والتاريخ",
+      "parent_cue": {
+        "text": "❓ اسأل طفلك: لو عندك مرسم خاص بيك، إيه أكتر حاجة تحب ترسمها؟"
+      },
+      "text": "مشت ليلى بخطوات هادية بين حوامل اللوحات. وقفت قدام لوحة زيتية كبيرة مرسوم فيها شجرة الحارة القديمة والبيوت حواليها من خمسين سنة، وكانت الألوان دافية ومريحة للعين.\n\nأما سليم فراح على الترابيزة الكبيرة في النص، وحرك بصباعه ترس صغير في نموذج الكرة الفلكية، فدارت الكواكب النحاسية الصغيرة حوالين الشمس بحركة ناعمة ومحكمة جدًا.\n\nقال سليم: «اللي كان بيقعد في الأوضة دي كان بيحب حاجتين في نفس الوقت: الفن والهندسة! كان بيرسم بالألوان ويصنع مجسمات دقيقة!»"
+    },
+    {
+      "id": "story_025_p6",
+      "image_asset": "story_025_wooden_toys",
+      "layout": "full_illustration_text",
+      "scene_title": "صندوق الألعاب الخشبية القديمة",
+      "image_prompt": "Warm, colorful, soft storybook illustration for children ages 4-8. Laila and Salim kneeling beside an open carved chest, pulling out beautifully crafted wooden toys: a wind-up wooden bird with articulated wings, a carved acrobat figure on bars, and painted wooden dominoes. Both kids smiling with wonder.",
+      "alt_text": "ليلى وسليم يجلسان بجوار صندوق خشبي مزخرف ويخرجان منه ألعابًا خشبية جميلة وطائرًا يرفرف بالزنبرك",
+      "mood_hint": "لعب وبراءة وفرحة طفولية أصيلة",
+      "parent_cue": {
+        "text": "😄 جرب تقلد حركة الطائر الخشبي وهو بيرفرف بجناحاته: فْـلابْ فْـلابْ!"
+      },
+      "text": "في ركن الأوضة، لقوا صندوق خشب مطعم بالصدف. فتحه سليم بفضول، ولقوا جواه مجموعة ألعاب خشبية يدوية الصنع مدهشة:\n- عصفور خشبي صغير ليه زنبرك، لما بتلفه بيرفرف بجناحاته كأنه حقيقي!\n- لاعب جمباز خشبي بيتشقلب على عمودين لما تضغط على القاعدة.\n- وقطع دومينو خشبية مرسوم على كل واحدة حيوان من حيوانات الريف بألوان زاهية.\n\nلف سليم زنبرك العصفور الخشبي وحطه على كفه، فبدأت جناحاته ترفرف برقة وصوت تكتكة ممتع، فضحكت ليلى وسقفت بإيديها بسعادة غامرة."
+    },
+    {
+      "id": "story_025_p7",
+      "image_asset": "story_025_sketchbook",
+      "layout": "top_illustration_bottom_text",
+      "scene_title": "قراءة دفتر الرسومات والأفكار",
+      "image_prompt": "Warm, colorful, soft storybook illustration for children ages 4-8. Salim and Laila sitting cross-legged on a large round woven carpet in the center of the room, looking together through an open sketchbook filled with watercolor illustrations of animals, plants, and starry constellations. Sunlight warming their faces.",
+      "alt_text": "ليلى وسليم يجلسان على سجادة دائرية ويتصفحان دفتر رسومات كبير ممتلئ بالحيوانات والنجوم",
+      "mood_hint": "إلهام وشغف بالرسم والمعرفة",
+      "parent_cue": {
+        "text": "🎭 اقرأ بنبرة إعجاب وتقدير: الرسومات دي فيها حب كبير للحارة ولكل تفاصيلها!"
+      },
+      "text": "قعد الصاحبان على السجادة المدورة في نص الأوضة، وفتحوا كشكول رسم كبير غلافه من الجلد البني السميك.\n\nكانت كل صفحة عبارة عن مغامرة فنية ممتعة:\nصفحة فيها رسمة لقطط الحارة وحركاتهم المضحكة، وصفحة تانية فيها تصميم لطاحونة هوا صغيرة بتولد طاقة لسقي الزرع، وصفحة تالتة لخريطة النجوم في سماء القاهرة وقت الصيف.\n\nقالت ليلى وهي بتبص للدفتر بانبهار: «الدفتر ده مش مجرد رسومات.. ده كان دفتر أحلام وأفكار لتطوير الحارة وإسعاد أهلها!»"
+    },
+    {
+      "id": "story_025_p8",
+      "image_asset": "story_025_teta_arrives",
+      "layout": "text_over_image",
+      "scene_title": "انضمام الكبار ومشاركة الذكريات",
+      "image_prompt": "Warm, colorful, soft storybook illustration for children ages 4-8. Teta Nawal and Ammo Fawzy stand in the doorway of the attic studio, smiling with immense warmth at the children. Teta Nawal explains that this was the family's shared creative workshop. Soft lighting.",
+      "alt_text": "تيتا نوال وعم فوزي يقفان عند مدخل المرسم ويبتسمان بفرح واعتزاز لرؤية الأطفال يكتشفون الغرفة",
+      "mood_hint": "دفء ولمة عائلة محبة",
+      "parent_cue": {
+        "text": "🎭 اقرأ كلام تيتا نوال بصوت حنون وبسمة مطمئنة"
+      },
+      "text": "وفجأة، سمعوا صوت خطوات هادية عند الباب، وبصوا لقوا تيتا نوال وعم فوزي واقفين بيبتسموا بحب كبير.\n\nقالت تيتا نوال وهي بتمسح على راس ليلى: «كنت عارفة إنكم هتلاقوا المفتاح في يوم من الأيام يا ولاد! الأوضة دي كانت ورشة الأحلام لجدكم ولأهل البيت كلهم.. كنا بنتجمع هنا في الإجازات نرسم ونخترع ونصلح الألعاب سوا.»\n\nوقال عم فوزي وهو بيبص للتلسكوب بحنين: «وأنا هنا اتعلمت أول درس في النجارة والميكانيكا من وأنا ولد صغير قد سليم!»"
+    },
+    {
+      "id": "story_025_p9",
+      "image_asset": "story_025_new_project",
+      "layout": "full_illustration_text",
+      "scene_title": "بداية إبداع ومشروع جديد",
+      "image_prompt": "Warm, colorful, soft storybook illustration for children ages 4-8. Laila at a wooden desk sketching a new drawing of the courtyard tree on fresh paper, while Salim and Ammo Fawzy use wooden glue and clamps to repair a wooden model airplane on the workbench. Cheerful multi-generational creative joy.",
+      "alt_text": "ليلى ترسم على طاولة خشبية وسليم وعم فوزي يصلحان مجسم طيارة خشبية بالغراء والأدوات",
+      "mood_hint": "عمل جماعي ونشاط وحيوية",
+      "parent_cue": {
+        "text": "😄 اسأل طفلك: لو ساعدت سليم وعم فوزي، هتحب تلون الطيارة بلون إيه؟"
+      },
+      "text": "ما ضيعوش وقت! فتحوا الشبابيك ودخل الهوا النقي، وبدأ العمل والنشاط في المرسم بعد سنين من الهدوء.\n\nقعدت ليلى على المكتب الخشبي وبدأت بألوان مائية جديدة ترسم لوحة لبيوت الحارة في وقت الغروب، وسليم وعم فوزي جابوا الغراء ومسامير صغيرة وبدأوا يصلحوا طيارة خشبية قديمة كانت محتاجة تثبيت للجناحين.\n\nوكانت تيتا نوال بترتب دفاتر الرسم وبتجهز لهم شاي دافي وبسكوت يانسون مقرمش، والأوضة اتملت بأصوات الضحك والنقاشات الفنية الجميلة."
+    },
+    {
+      "id": "story_025_p10",
+      "image_asset": "story_025_room_of_wonders",
+      "layout": "top_illustration_bottom_text",
+      "scene_title": "الغرفة التي لن تغلق بعد اليوم",
+      "image_prompt": "Warm, colorful, soft storybook illustration for children ages 4-8. Wide glowing view of the studio in the golden hour: the door is propped open, fresh plants decorate the windowsill, drawings hang on a line to dry, and the family stands together admiring their new shared creative space. Inspiring and cozy.",
+      "alt_text": "المرسم مضاء بنور الغروب الذهبي والباب مفتوح على مصراعيه واللوحات معلقة لتجف والكل مبتسم",
+      "mood_hint": "إنجاز عظيم وأمل وسعادة أسرية دائمة",
+      "parent_cue": {
+        "text": "🎭 اختم القصة بحماس وثقة: أبواب الإبداع لما بتتفتح.. ما بتتقفلش تاني أبدًا!"
+      },
+      "text": "مع نهاية اليوم، كانت اللوحات الجديدة متعلقة على حبل غسيل صغير بمشابك خشب عشان تنشف، والنباتات الخضرا رجعت تزين الشباك الكبير، والطيارة الخشبية بقت جاهزة للطيران من جديد.\n\nعلق سليم المفتاح النحاسي في مكان مخصص جنب الباب وقال: «الباب ده خلاص مش هيتقفل بقفل حديد تاني.. ده بقى مقر نادي المستكشفين والفنانين في الحارة!»\n\nابتسمت تيتا نوال واحتضنتهم بحب.. وعرفت ليلى وسليم إن أجمل الأسرار مش اللي بنخبيها، لكن اللي بنكتشفها ونشارك نورها وجمالها مع كل الناس اللي بنحبهم."
+    }
+  ]
+}

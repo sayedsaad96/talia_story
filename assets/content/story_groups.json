@@ -1,0 +1,46 @@
+{
+  "story_groups": [
+    {
+      "story_group_id": "group_025_bab_akher_almamar",
+      "editions": [
+        {"story_id": "story_025_egy", "language": "egyptian_arabic"},
+        {"story_id": "story_025_msa", "language": "msa_simplified"}
+      ]
+    },
+    {
+      "story_group_id": "group_026_rehlat_felfel_ila_albahr",
+      "editions": [
+        {"story_id": "story_026_egy", "language": "egyptian_arabic"},
+        {"story_id": "story_026_msa", "language": "msa_simplified"}
+      ]
+    },
+    {
+      "story_group_id": "group_027_alfanous_alazi_lam_yodee",
+      "editions": [
+        {"story_id": "story_027_egy", "language": "egyptian_arabic"},
+        {"story_id": "story_027_msa", "language": "msa_simplified"}
+      ]
+    },
+    {
+      "story_group_id": "group_028_sirr_alwaraka_alzarqaa",
+      "editions": [
+        {"story_id": "story_028_egy", "language": "egyptian_arabic"},
+        {"story_id": "story_028_msa", "language": "msa_simplified"}
+      ]
+    },
+    {
+      "story_group_id": "group_029_yaum_ikhtafat_alkahraba",
+      "editions": [
+        {"story_id": "story_029_egy", "language": "egyptian_arabic"},
+        {"story_id": "story_029_msa", "language": "msa_simplified"}
+      ]
+    },
+    {
+      "story_group_id": "group_030_alqitta_walqamar",
+      "editions": [
+        {"story_id": "story_030_egy", "language": "egyptian_arabic"},
+        {"story_id": "story_030_msa", "language": "msa_simplified"}
+      ]
+    }
+  ]
+}

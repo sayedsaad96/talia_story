@@ -1,0 +1,17 @@
+{
+  "id": "story_024",
+  "slug": "alsamaka_ali_aradat_royat_alsahraa",
+  "title": "السمكة التي أرادت رؤية الصحراء",
+  "series": "hakayat_teta_nawal",
+  "language_mode": "msa_simplified",
+  "age_band": "6_7",
+  "estimated_minutes": 8,
+  "cover_asset": "cover_story_024",
+  "description": "خيال عن الفضول وحدود كل بيئة، ينتهي بتبادل الحكايات بين البحر والصحراء.",
+  "characters": ["teta_nawal"],
+  "themes": ["curiosity", "empathy"],
+  "end_question": "لو قابلت صديقًا من بيئة مختلفة، بماذا تسأله؟",
+  "premium": false,
+  "version": 1,
+  "pages": []
+}

@@ -1,0 +1,107 @@
+{
+  "@@locale": "ar",
+
+  "appTitle": "حكاية طاليا",
+
+  "onboardingWelcomeTitle": "كل ليلة… حكاية تقرّبكم من بعض.",
+  "onboardingWelcomeCta": "نبدأ",
+  "onboardingAgeTitle": "سن طفلك كام؟",
+  "onboardingAgeSubtitle": "ده بيساعدنا نرشح لكم الحكاية المناسبة.",
+  "onboardingLanguageTitle": "عايزين الحكايات بإيه؟",
+  "onboardingLanguageSubtitle": "ممكن تغيروا اختياركم في أي وقت من إعدادات الأهل.",
+  "onboardingLanguageEgyptianTitle": "عامية مصرية",
+  "onboardingLanguageEgyptianSubtitle": "قصص بتحسّها زي الحكاية في البيت.",
+  "onboardingLanguageMsaTitle": "عربية فصحى",
+  "onboardingLanguageMsaSubtitle": "قصص بفصحى سهلة ومناسبة للأطفال.",
+  "onboardingLanguageBothTitle": "الاتنين",
+  "onboardingLanguageBothSubtitle": "استمتعوا بالعامية والفصحى معًا.",
+  "onboardingReadyTitle": "جاهزين لأول حكاية!",
+  "onboardingReadyCta": "ابدأ أول حكاية",
+  "onboardingContinue": "التالي",
+  "onboardingSkip": "تخطي",
+
+  "navHome": "الرئيسية",
+  "navExplore": "استكشف",
+  "navFavorites": "المفضلة",
+  "navParent": "للأهل",
+
+  "homeGreetingMorning": "صباح الخير!",
+  "homeGreetingAfternoon": "مساء الفل!",
+  "homeGreetingEvening": "مساء الخير!",
+  "homeGreetingNight": "تصبحوا على خير!",
+  "homeStoryOfTheDay": "حكاية النهارده",
+  "homeContinueReading": "كمّلوا الحكاية",
+  "homeFeaturedSeries": "السلاسل المميزة",
+  "homeShortBeforeBed": "قصص قصيرة قبل النوم",
+  "homeNewIssue": "العدد الجديد",
+  "homeSeeAll": "شوف الكل",
+
+  "libraryTitle": "استكشف",
+  "libraryFilterLanguage": "اللغة",
+  "libraryFilterAge": "السن",
+  "libraryFilterDuration": "المدة",
+  "libraryFilterSeries": "السلسلة",
+  "libraryClearFilters": "مسح الفلاتر",
+  "libraryNoResults": "مفيش حكايات بهذه الفلاتر… جربوا تشيلوا فلتر.",
+  "libraryComingSoon": "قريباً",
+
+  "seriesPageStories": "الحكايات",
+
+  "storyDetailsStart": "ابدأ الحكاية",
+  "storyDetailsContinue": "كمّل الحكاية",
+  "storyDetailsCharacters": "الشخصيات",
+  "storyDetailsComingSoon": "الحكاية دي جاية قريباً",
+  "storyDetailsSwitchEdition": "غيّر النسخة",
+
+  "readerExit": "خروج",
+  "readerExitConfirmTitle": "تخرج من الحكاية؟",
+  "readerExitConfirmBody": "هنحفظ مكانكم وترجعوا تكملوا لما تحبوا.",
+  "readerExitConfirmCancel": "لسه بدري",
+  "readerExitConfirmOk": "خروج",
+
+  "storyCompleteTitle": "خلصت الحكاية ❤️",
+  "storyCompleteQuestionTitle": "سؤال للحكاية",
+  "storyCompleteFeedbackTitle": "حبوها؟",
+  "storyCompleteFeedbackLoved": "حبيناها",
+  "storyCompleteFeedbackOkay": "كويسة",
+  "storyCompleteFeedbackNotForUs": "مش لينا",
+  "storyCompleteReplay": "اقرأ تاني",
+  "storyCompleteRelated": "حكاية تانية من نفس السلسلة",
+  "storyCompleteBackHome": "الرئيسية",
+
+  "favoritesTitle": "المفضلة",
+  "favoritesEmptyTitle": "لسه مفيش حكايات مفضّلة",
+  "favoritesEmptySubtitle": "دوسوا على القلب في أي حكاية عشان تضيفوها هنا.",
+
+  "parentSettingsTitle": "للأهل",
+  "parentSettingsAge": "سن الطفل",
+  "parentSettingsLanguage": "لغة الحكايات",
+  "parentSettingsAbout": "عن التطبيق",
+  "parentSettingsPrivacy": "الخصوصية",
+  "parentGateTitle": "تأكيد ولي الأمر",
+  "parentGateBody": "من فضلك احسب الناتج للمتابعة.",
+  "parentGateWrong": "الإجابة غلط، حاولوا تاني.",
+  "parentGateCancel": "إلغاء",
+  "parentGateConfirm": "تأكيد",
+
+  "ageBand4to5": "٤-٥ سنين",
+  "ageBand6to7": "٦-٧ سنين",
+  "ageBand8plus": "٨ سنين وأكبر",
+
+  "languageEgyptian": "عامية مصرية",
+  "languageMsa": "فصحى",
+  "languageDual": "نسختين",
+
+  "common_minutesShort": "{minutes} د",
+  "@common_minutesShort": {
+    "placeholders": { "minutes": {"type": "int"} }
+  },
+
+  "commonRetry": "حاول تاني",
+  "commonSeeAll": "شوف الكل",
+  "commonOk": "تمام",
+
+  "errorGeneric": "حصل خطأ غير متوقع. حاولوا تاني.",
+  "errorAssetMissing": "الصورة دي غير متوفرة دلوقتي.",
+  "errorContentInvalid": "الحكاية دي فيها مشكلة، هنعرضها لاحقًا."
+}

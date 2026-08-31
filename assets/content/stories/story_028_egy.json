@@ -1,0 +1,18 @@
+{
+  "id": "story_028_egy",
+  "slug": "sirr_alwaraka_alzarqaa_egy",
+  "title": "سر الورقة الزرقاء",
+  "series": "nadi_almustakshifin",
+  "language_mode": "egyptian_arabic",
+  "age_band": "8_plus",
+  "estimated_minutes": 9,
+  "cover_asset": "cover_story_028",
+  "description": "سلسلة أدلة ورقية تقود إلى رسالة شكر مخفية لشخص في الحي.",
+  "characters": ["laila", "salim"],
+  "themes": ["kindness", "curiosity"],
+  "end_question": "لمين تحبوا تكتبوا رسالة شكر مخفية؟",
+  "story_group_id": "group_028_sirr_alwaraka_alzarqaa",
+  "premium": false,
+  "version": 1,
+  "pages": []
+}
